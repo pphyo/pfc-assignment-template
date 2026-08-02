@@ -1,7 +1,7 @@
 # 📝 Solution: How Numbers Become Letters?
 
-**Student Name:** [Your Name / e.g., Kyaw Kyaw]
-**Date:** [YYYY-MM-DD]
+**Student Name:** Hein Htet San
+**Date:** 2026/08/2
 
 ---
 
@@ -9,38 +9,38 @@
 
 #### (a) How Computers Display Characters
 * **Answer:**
-  > [Explain the process from keyboard press -> number code -> screen display here...]
+  > By storing binary into characters.
 
 #### (b) ASCII vs. Unicode
-* **Main Difference:** [ Write your answer here... ]
-* **Why Unicode was created:** [ Write your answer here... ]
+* **Main Difference:** Unicode can store more bits per character than ASCII.
+* **Why Unicode was created:** For supporting almost all languages, scripts, and emojis
 
 ---
 
 ### Task 2: ASCII & Character Encoding
 
 #### (a) ASCII Limitations
-* **Bits per character in ASCII:** [ ... ] Bits
-* **Maximum unique characters in ASCII:** [ ... ] characters
+* **Bits per character in ASCII:** 8 Bits
+* **Maximum unique characters in ASCII:** 256
 
 #### (b) Encoding the word "CAT"
-* **'C':** Decimal = `[ ... ]` | 8-bit Binary = `[ ........ ]`
-* **'A':** Decimal = `[ ... ]` | 8-bit Binary = `[ ........ ]`
-* **'T':** Decimal = `[ ... ]` | 8-bit Binary = `[ ........ ]`
+* **'C':** Decimal = 67 | 8-bit Binary = 01000011
+* **'A':** Decimal = 65 | 8-bit Binary = 01000001
+* **'T':** Decimal = 84 | 8-bit Binary = 01010100
 
 ---
 
 ### Task 3: Text Storage & Byte Calculation
 
 #### (a) Memory in Bytes for `"Hello, World!"`
-* **Answer:** [ ... ] Bytes
+* **Answer:** 13 Bytes
 
 #### (b) Total Bits
-* **Calculation:** [ ... Bytes ] × [ ... ]
-* **Answer:** [ ... ] Bits
+* **Calculation:** 1024 Bytes  × 8
+* **Answer:** 8192 Bits
 
 #### (c) Multi-byte Characters (Myanmar Script & Emojis)
 * **Answer:**
-  > [Explain why UTF-8 uses multiple bytes for Unicode characters outside the ASCII range...]
+  For easy compiling from old to new.
 
 ---
