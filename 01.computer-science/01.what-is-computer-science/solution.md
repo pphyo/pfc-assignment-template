@@ -1,37 +1,37 @@
 # 📝 Solution: What is Computer Science?
 
-**Student Name:** [Your Name / e.g., Kyaw Kyaw]
-**Date:** [YYYY-MM-DD]
+**Student Name:** Phyo Yadanar Su
+**Date:** [2026-08-07]
 
 ---
 
 ### 1. Real-world Analogy
 
-> Selected Daily Activity: **[e.g., Making Coffee]**
+> Selected Daily Activity: **Washing clothes**
 
 * **Problem:**
-  * [Write your answer here...]
+  * I will clean the dirty clothes.
 * **Input:**
-  * [Write your answer here...]
+  * I put clothes in the washing machine to wash them.I also need water and detergent as inputs.
 * **Process:**
-  * [Write your answer here...]
+  * To wash clothes,I put water in the machine.Then,I add detergent and clothes.Finally, rinse the clothes with clean water and spin them to remoce the water.
 * **Output:**
-  * [Write your answer here...]
+  * If the clothes are clean, the washing machine will stop.
 
 ---
 
 ### 2. Digital App Analogy (Software)
 
-> Selected Application: **[e.g., Foodpanda]**
+> Selected Application: Grab
 
 * **Problem:**
-  * [Write your answer here...]
+  * I want to book a ride to go to my destination using the Grab application.
 * **Input:**
-  * [Write your answer here...]
+  * Enter the destination in the Grab application.
 * **Process:**
-  * [Write your answer here...]
+  * First, the Grab application searches for available cars near the destination. Then, it shows the available cars to the user. The user selects a car and makes a booking.
 * **Output:**
-  * [Write your answer here...]
+  * You can choose a car and book a ride.
 
 ---
 
@@ -40,4 +40,4 @@
 Explain the statement *"Computer Science is not just about writing code"* in your own words. (*AI contents are not allowed.*)
 
 **Answer:**
-> [Write your detailed explanation here...]
+> Computer Science is about problem-solving. We can use input, process, and output to solve problems. A computer receives input, processes it, and produces output. Therefore, Computer Science is not only about coding. It also includes logical thinking to solve problems.
