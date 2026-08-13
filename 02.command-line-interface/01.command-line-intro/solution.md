@@ -1,7 +1,7 @@
 # 📝 Solution: Command Line Introduction
 
-**Student Name:** [Your Name]  
-**Date:** [YYYY-MM-DD]
+**Student Name:** May Mon Nwe Myo Hla 
+**Date:** 2026-08-13
 
 ---
 
@@ -11,31 +11,31 @@
 
 **Answer:**
 
-> [Write your answer here...]
+> Graphical User Interface
 
 ### (b) What is a CLI?
 
 **Answer:**
 
-> [Write your answer here...]
+> Command Line Interface
 
 ### (c) A Task That Can Be Done with Both
 
-**Selected Task:** [Write a task here...]
+**Selected Task:** Creating a new folder
 
 **Using GUI:**
 
-> [Explain how the task could be done using a GUI...]
+> Right-click on the mouse, select New, and click Folder.
 
 **Using CLI:**
 
-> [Explain how the same task could be done using a CLI...]
+> Open the terminal and type mkdir folder_name.
 
 ### (d) Why Should Developers Learn the CLI?
 
 **Answer:**
 
-> [Write your answer here...]
+> Because CLI is faster, uses less memory and allows developers to automate repetitive tasks and manage remote servers easily.
 
 ---
 
@@ -43,15 +43,15 @@
 
 ### Terminal
 
-> [Explain what a Terminal is...]
+> The application where you type commands and see their output.
 
 ### Shell
 
-> [Explain what a Shell is...]
+> The program that reads your commands and asks the operating system to execute them.
 
 ### Example Shell
 
-> [Write one example...]
+> PowerShell
 
 ---
 
@@ -72,7 +72,7 @@ ls
 
 ### Explanation
 
-> [Explain the flow in your own words...]
+> 1.User types ls in the terminal and presses Enter. 2.The shell reads the command and searches for the ls program. 3.The operating system runs the Ls program and gathers the list of files. 4.The terminal displays the file list output to the user.
 
 ---
 
@@ -86,9 +86,9 @@ ls -la projects
 
 | Part      | Answer   | Purpose   |
 |-----------|----------|-----------|
-| Command   | [answer] | [purpose] |
-| Option(s) | [answer] | [purpose] |
-| Argument  | [answer] | [purpose] |
+| Command   | ls | Specifies the action to list directory contents |
+| Option(s) | -la | Modifies behavior to show hidden files in long format |
+| Argument  | projects | Specifies the target directory to run the command on |
 
 ---
 
@@ -96,12 +96,12 @@ ls -la projects
 
 ### (a) Main Command-Line Style
 
-> [Write your answer here...]
+> Unix / POSIX style
 
 ### (b) Linux and macOS
 
-> [Explain why most commands in this module work on both...]
+> Because both Linux and macOS are Unix-like operating systems that share standard Unix command-line utilities.
 
 ### (c) Windows Environment
 
-> [Write your answer here...]
+> Git Bash, WSL, PowerShell
