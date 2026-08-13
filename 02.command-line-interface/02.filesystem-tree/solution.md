@@ -1,7 +1,7 @@
 # 📝 Solution: Filesystem Tree and Your Current Location
 
-**Student Name:** [Your Name]  
-**Date:** [YYYY-MM-DD]
+**Student Name:** May Mon Nwe Myo Hla 
+**Date:** 2026-08-13
 
 ---
 
@@ -9,19 +9,19 @@
 
 ### (a) What does `/` represent?
 
-> [Write your answer here...]
+> The root directory, which is the starting point or top level of the entire file system hierarchy.
 
 ### (b) Parent Directory of `student`
 
-> [Write your answer here...]
+> /home
 
 ### (c) Absolute Path to `projects`
 
-> [Write the path here...]
+> /home/student/projects
 
 ### (d) Documents, Downloads, and projects
 
-> [Write your answer here...]
+> These are subdirectories located inside the /home/student directory.
 
 ---
 
@@ -36,20 +36,20 @@ pwd
 ### My Output
 
 ```text
-[Paste your pwd output here]
+/home/student
 ```
 
 ### What Does `pwd` Mean?
 
-> [Write your answer here...]
+> Print Working Directory
 
 ### What Does the Output Represent?
 
-> [Write your answer here...]
+> It shows the absolute path of the directory you are currently working in.
 
 ### Path Type
 
-> [Absolute or Relative? Explain briefly.]
+> Absolute Path, because it starts from the root directory(/).
 
 ---
 
@@ -63,9 +63,9 @@ ls
 
 ### Entries from My Directory
 
-1. [entry]
-2. [entry]
-3. [entry]
+1. Documents
+2. Downloads
+3. projects
 
 ---
 
@@ -77,11 +77,11 @@ ls -l
 
 ### What Changed?
 
-> [Describe the difference...]
+> It displays the directory contents in a long format, showing extra details such as file permissions, owner, file size and modification date.
 
 ### Additional Information I Observed
 
-> [Write your observations here...]
+> I observed file permissions like drwxr-xr-x, number of links, owner name, group name, file size in bytes and the date/time of last modification.
 
 ---
 
@@ -95,16 +95,16 @@ ls -a
 
 ### (a) Did Additional Entries Appear?
 
-> [Yes / No — explain briefly.]
+> Yes, additional entries appeared because -a displays all files, including hidden files that start with a dot (.).
 
 ### (b) Dot-Prefixed Names
 
-> [Explain what names beginning with `.` represent...]
+> Names beginning with a dot represent hidden files and directories. A single dot refers to the current directory, while double dots refer to the parent directory.
 
 ### (c) Examples from My Terminal
 
-1. [example]
-2. [example]
+1. .bashrc
+2. .git
 
 ---
 
@@ -112,12 +112,12 @@ ls -a
 
 ### Filesystem
 
-> [Explain in your own words...]
+> A filesystem is the overall structure and system used by an operating system to organize, store and manage files on a storage device.
 
 ### Directory
 
-> [Explain in your own words...]
+> A directory or folder is a container used to store and organize files and other subdirectories.
 
 ### Working Directory
 
-> [Explain in your own words...]
+> The working directory is the specific directory in which the user or terminal is currently operating.
