@@ -1,7 +1,7 @@
 # 📝 Solution: Files, Content, Search, and Pipelines
 
-**Student Name:** [Your Name]
-**Date:** [YYYY-MM-DD]
+**Student Name:** Zay Moe Yan
+**Date:** 2026-08-19
 
 ---
 
@@ -10,23 +10,21 @@
 ### Commands Used
 
 ```bash
-[command 1]
-[command 2]
-[command 3]
-[command 4]
-[command 5]
+mkdir cli-assignment-04 
+cd cli-assignment-04 
+mkdir logs notes backup
 ```
 
 ### `pwd` Output
 
 ```text
-[Paste your output here]
+/Users/username/cli-assignment-04
 ```
 
 ### Directory Contents
 
 ```text
-[Paste or describe your ls output here]
+backup	logs	notes
 ```
 
 ---
@@ -36,30 +34,32 @@
 Write the commands in the exact order you used them.
 
 ```bash
-[create notes.txt]
+touch notes.txt
 
-[copy notes.txt to backup/notes.txt]
+cp notes.txt backup/notes.txt
 
-[copy notes.txt to temp-notes.txt]
+cp notes.txt temp-notes.txt
 
-[move temp-notes.txt into notes/]
+mv temp-notes.txt notes
 
-[rename it to old-notes.txt]
+mv notes/temp-notes.txt notes/old-notes.txt 
 
-[create delete-me.txt]
+touch delete-me.txt
 
-[delete delete-me.txt]
+rm delete-me.txt 
 ```
 
 ### Final Check
 
 ```bash
-[Write the commands you used to verify the final files/directories]
+ls
+ls notes
+ls backup
 ```
 
 ### Observation
 
-> [Briefly explain the difference between `cp` and `mv`.]
+> `cp` means creating a duplicate of a file or directory at a specified destination while leaving the original item unchanged. `mv` means moving a file or directory from its current location to a new destination, removing it from the source location. It is also the standard command used to rename files and directories.
 
 ---
 
@@ -68,28 +68,35 @@ Write the commands in the exact order you used them.
 ### Commands Used
 
 ```bash
-[Write the command that creates/overwrites notes.txt]
+echo "Command Line Notes" > notes.txt 
 
-[Write the append commands here]
+echo "pwd shows the current directory" >> notes.txt 
+echo "ls lists files and directories" >> notes.txt
+echo "cd changes the current directory" >> notes.txt
+echo "grep searches for matching lines" >> notes.txt
 ```
 
 ### `notes.txt` Content
 
 ```text
-[Paste the output of cat notes.txt]
+Command Line Notes
+pwd shows the current directory
+ls lists files and directories
+cd changes the current directory
+grep searches for matching lines
 ```
 
 ### (a) What Does `>` Do?
 
-> [Write your answer here...]
+> Redirects output to a file, creating a new file or completely replacing the contents of an existing file.
 
 ### (b) What Does `>>` Do?
 
-> [Write your answer here...]
+> Appends (adds) output to the end of a file without erasing or altering its existing content. (If the file doesn't exist, it creates it.)
 
 ### (c) What Happens When `>` Is Used on an Existing File?
 
-> [Write your answer here...]
+> It completely overwrites (erases) all existing text in the file and replaces it with the new command output.
 
 ---
 
@@ -98,9 +105,15 @@ Write the commands in the exact order you used them.
 ### Commands Used
 
 ```bash
-[Write your echo > command here]
+echo "INFO Application started" > logs/application.log 
 
-[Write your echo >> commands here]
+echo "INFO Database connected" >> logs/application.log
+echo "WARN Memory usage is high" >> logs/application.log
+echo "ERROR Payment service unavailable" >> logs/application.log
+echo "INFO Retrying payment" >> logs/application.log
+echo "ERROR Payment retry failed" >> logs/application.log
+echo "WARN Disk space is low" >> logs/application.log
+echo "INFO Application stopped" >> logs/application.log
 ```
 
 ### Verification
@@ -114,7 +127,14 @@ cat logs/application.log
 Output:
 
 ```text
-[Paste the complete output here]
+INFO Application started
+INFO Database connected
+WARN Memory usage is high
+ERROR Payment service unavailable
+INFO Retrying payment
+ERROR Payment retry failed
+WARN Disk space is low
+INFO Application stopped
 ```
 
 ---
@@ -126,13 +146,15 @@ Output:
 Command:
 
 ```bash
-[Write your command here]
+head -n 3 logs/application.log
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+INFO Application started
+INFO Database connected
+WARN Memory usage is high
 ```
 
 ---
@@ -142,13 +164,15 @@ Output:
 Command:
 
 ```bash
-[Write your command here]
+tail -n 3 logs/application.log
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+ERROR Payment retry failed
+WARN Disk space is low
+INFO Application stopped
 ```
 
 ---
@@ -158,32 +182,32 @@ Output:
 Command:
 
 ```bash
-[Write the command used to open the file]
+less logs/application.log
 ```
 
 Search expression:
 
 ```text
-[Write how you searched for ERROR]
+/ERROR
 ```
 
 Next match key:
 
 ```text
-[Write the key here]
+n
 ```
 
 Exit key:
 
 ```text
-[Write the key here]
+q
 ```
 
 ### Short Explanation
 
 What is the advantage of using `less` instead of `cat` for a very large file?
 
-> [Write your answer here...]
+> `less` reads the file page-by-page, allowing you to scroll up and down, search for text, and view content interactively without flooding your terminal screen. Unlike `cat`, which prints the entire file at once and can freeze our terminal or waste memory on large files, less loads only what is displayed on the screen, making it much faster and memory-efficient.
 
 ---
 
@@ -194,13 +218,14 @@ What is the advantage of using `less` instead of `cat` for a very large file?
 Command:
 
 ```bash
-[Write your command here]
+grep "ERROR" logs/application.log
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+ERROR Payment service unavailable
+ERROR Payment retry failed
 ```
 
 ---
@@ -210,13 +235,14 @@ Output:
 Command:
 
 ```bash
-[Write your command here]
+grep "WARN" logs/application.log
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+WARN Memory usage is high
+WARN Disk space is low
 ```
 
 ---
@@ -226,13 +252,14 @@ Output:
 Command:
 
 ```bash
-[Write your command here]
+grep -n "ERROR" logs/application.log
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+5:ERROR Payment service unavailable
+7:ERROR Payment retry failed
 ```
 
 ---
@@ -242,13 +269,13 @@ Output:
 Command:
 
 ```bash
-[Write your command here]
+grep -c "INFO" logs/application.log
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+4
 ```
 
 ---
@@ -260,13 +287,14 @@ Output:
 Command:
 
 ```bash
-[Write your command here]
+grep "ERROR" logs/application.log > errors.txt
 ```
 
 ### Initial `errors.txt`
 
 ```text
-[Paste the output of cat errors.txt]
+ERROR Payment service unavailable
+ERROR Payment retry failed
 ```
 
 ---
@@ -276,20 +304,23 @@ Command:
 Command:
 
 ```bash
-[Write your command here]
+grep "WARN" logs/application.log >> errors.txt 
 ```
 
 ### Final `errors.txt`
 
 ```text
-[Paste the final file content here]
+ERROR Payment service unavailable
+ERROR Payment retry failed
+WARN Memory usage is high
+WARN Disk space is low
 ```
 
 ### Explanation
 
 Why did you use `>>` instead of `>` for the WARN lines?
 
-> [Write your answer here...]
+> `>>` (append) was used to add the WARN lines to the end of errors.txt while keeping the existing ERROR lines intact. If `>` (overwrite) had been used instead, it would have completely wiped out the ERROR lines already in the file and replaced them with only the WARN lines.
 
 ---
 
@@ -300,13 +331,14 @@ Why did you use `>>` instead of `>` for the WARN lines?
 Command:
 
 ```bash
-[Write your pipeline here]
+ls -la | grep ".txt" 
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+-rw-r--r--   1 username  staff   110 19 Aug 15:27 errors.txt
+-rw-r--r--   1 username  staff   148 19 Aug 14:08 notes.tx
 ```
 
 ---
@@ -316,24 +348,25 @@ Output:
 Command:
 
 ```bash
-[Write your pipeline here]
+cat logs/application.log | grep "ERROR"
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+ERROR Payment service unavailable
+ERROR Payment retry failed
 ```
 
 ### Shorter Version
 
 ```bash
-[Write the shorter grep command here]
+grep "ERROR" logs/application.log
 ```
 
 ### Why Is `cat` Not Required Here?
 
-> [Write your explanation here...]
+> `grep` is built to accept file paths directly as arguments. It can open and read logs/application.log on its own without needing `cat` to print the file contents into it through a pipe.
 
 ---
 
@@ -344,21 +377,24 @@ Output:
 Write the commands in the exact order you used them.
 
 ```bash
-[create server.log]
+echo "INFO Server started" > server.log 
 
-[append the remaining lines]
+echo "ERROR Database unavailable" >> server.log
+echo "INFO Retrying connection" >> server.log
+echo "ERROR Connection timeout" >> server.log
+echo "INFO Server stopped" >> server.log
 
-[display the file]
+cat server.log
 
-[display the last 2 lines]
+tail -n 2 server.log 
 
-[search ERROR lines]
+grep "ERROR" server.log 
 
-[redirect ERROR lines]
+grep "ERROR" server.log > server-errors.txt
 
-[display server-errors.txt]
+cat server-errors.txt 
 
-[pipeline for .txt entries]
+ls | grep ".txt" 
 ```
 
 ---
@@ -366,13 +402,18 @@ Write the commands in the exact order you used them.
 ### `server.log`
 
 ```text
-[Paste the final server.log content here]
+INFO Server started
+ERROR Database unavailable
+INFO Retrying connection
+ERROR Connection timeout
+INFO Server stopped
 ```
 
 ### `server-errors.txt`
 
 ```text
-[Paste the final server-errors.txt content here]
+ERROR Database unavailable
+ERROR Connection timeout
 ```
 
 ---
@@ -381,7 +422,7 @@ Write the commands in the exact order you used them.
 
 ### 1. Which command was the most useful in this assignment?
 
-> [Write your answer here...]
+>  The `grep` command was the most useful because it allowed me to quickly search and filter through log files for specific keywords like ERROR or WARN without having to manually read every single line.
 
 ### 2. Explain the following workflow in your own words:
 
@@ -389,22 +430,22 @@ Write the commands in the exact order you used them.
 command → output → pipe/redirection → another command or file
 ```
 
-> [Write your explanation here...]
+> A command generates standard text output, which is then passed through a pipe (|) to serve as input for another command (to filter or transform it), or sent through redirection (> or >>) to save the final results into a file.
 
 ### 3. Complete the Mental Model
 
 ```text
-head = [answer]
+head = View the beginning (first 10 lines) of a file
 
-tail = [answer]
+tail = View the end (last 10 lines) of a file
 
-less = [answer]
+less = Interactively view and scroll through a file page-by-page
 
-grep = [answer]
+grep = Search and filter text for specific keywords or patterns
 
-> = [answer]
+> = Write or overwrite output into a file
 
->> = [answer]
+>> = Append output to the end of an existing file
 
-| = [answer]
+| = Send output from one command as input to another command
 ```
