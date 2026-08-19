@@ -1,7 +1,7 @@
 # 📝 Solution: Command Line Introduction
 
-**Student Name:** [Your Name]  
-**Date:** [YYYY-MM-DD]
+**Student Name:** Zay Moe Yan
+**Date:** 20260-8-19
 
 ---
 
@@ -9,31 +9,32 @@
 
 ### (a) What is a GUI?
 
-**Answer:**
+**Answer:** GUI stands for Graphical User Interface. It allows users to interact with a computer visually using icons, buttons, windows, and menus using a mouse or touch screen.
 
 > [Write your answer here...]
 
 ### (b) What is a CLI?
 
-**Answer:**
+**Answer:** CLI stands for Command Line Interface. It is a text-based tool where users type specific text commands to instruct the computer to perform operations.
 
 > [Write your answer here...]
 
 ### (c) A Task That Can Be Done with Both
 
-**Selected Task:** [Write a task here...]
+**Selected Task:** Opening a specific folder on the computer
 
-**Using GUI:**
+**Using GUI:** Open the file browser (e.g., Finder on macOS or File Explorer on Windows). Click through folders using your mouse. Double-click the target folder to open it.
 
 > [Explain how the task could be done using a GUI...]
 
-**Using CLI:**
+**Using CLI:** Open the Terminal application. Type cd path/to/folder (Change Directory) to navigate to the folder.
+Type open . (macOS) or explorer . (Windows) to open the folder window.
 
 > [Explain how the same task could be done using a CLI...]
 
 ### (d) Why Should Developers Learn the CLI?
 
-**Answer:**
+**Answer:** Learning the CLI is essential for developers for four main reasons which are essential developer tools, server management, automation, speed and contorl. Key tools like Git, build systems, cloud services, and containers (Docker) are built to run primarily via CLI commands. Most cloud servers operate without a graphical desktop interface, making CLI the only way to manage them remotely. Developers can combine commands into scripts to automate repetitive tasks instead of performing them manually. Typing direct commands is often much faster and gives precise control over the operating system.
 
 > [Write your answer here...]
 
@@ -43,15 +44,15 @@
 
 ### Terminal
 
-> [Explain what a Terminal is...]
+> The terminal is the interface application where users type commands and view text outputs.
 
 ### Shell
 
-> [Explain what a Shell is...]
+> The shell is the underlying program that interprets the user's text commands and asks the operating system to execute them.
 
 ### Example Shell
 
-> [Write one example...]
+> Zsh (or Bash / PowerShell)
 
 ---
 
@@ -65,14 +66,14 @@ ls
 
 ### Correct Order
 
-1. [First step]
-2. [Second step]
-3. [Third step]
-4. [Fourth step]
+1. The user types a command.
+2. The shell interprets the command.
+3. The program is executed.
+4. The program produces output.
 
 ### Explanation
 
-> [Explain the flow in your own words...]
+> When the user types a command called 'ls', the shell, the undeerlying program, interprests the the user's command and instructs the operating system to execute it. Finally, the program products output.
 
 ---
 
@@ -86,9 +87,9 @@ ls -la projects
 
 | Part      | Answer   | Purpose   |
 |-----------|----------|-----------|
-| Command   | [answer] | [purpose] |
-| Option(s) | [answer] | [purpose] |
-| Argument  | [answer] | [purpose] |
+| Command   | [ls]     | [Specifies the action/program to run (lists directory contents).] |
+| Option(s) | [-la]    | [Modifies command behavior: -l shows detailed/long format and -a includes hidden files.] |
+| Argument  | [projects] | [Specifies the target folder that the command will act upon.] |
 
 ---
 
@@ -96,12 +97,12 @@ ls -la projects
 
 ### (a) Main Command-Line Style
 
-> [Write your answer here...]
+> A Unix-style (Linux / POSIX) command-line environment (typically running a shell like Bash or Zsh).
 
 ### (b) Linux and macOS
 
-> [Explain why most commands in this module work on both...]
+> macOS is built on a Unix-based foundation (Darwin / BSD). Because both Linux and macOS share standard Unix roots, they use the same underlying syntax, standard shell utilities, and core terminal commands.
 
 ### (c) Windows Environment
 
-> [Write your answer here...]
+> To follow the Linux-style command examples in this course, students can use WSL(Window Subsystem for Linux) which allows users to run a real Linux distribution like Ubuntu, directly inside Windows without using a traditional virtual machine. It provides full compatibility with standard Linux commands and terminal tools. Git Bash which is a Bash terminal with popular Unix utilities, is also a good choice to test the Linux-style commands.
