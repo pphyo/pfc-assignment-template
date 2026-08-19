@@ -1,7 +1,7 @@
 # 📝 Solution: Filesystem Tree and Your Current Location
 
-**Student Name:** [Your Name]  
-**Date:** [YYYY-MM-DD]
+**Student Name:** Zay Moe Yan
+**Date:** 2026-08-19
 
 ---
 
@@ -9,19 +9,19 @@
 
 ### (a) What does `/` represent?
 
-> [Write your answer here...]
+> `/` represents Root Directory.
 
 ### (b) Parent Directory of `student`
 
-> [Write your answer here...]
+> Home Directory is the Parent Directory of `student`.
 
 ### (c) Absolute Path to `projects`
 
-> [Write the path here...]
+> /home/student/projects
 
 ### (d) Documents, Downloads, and projects
 
-> [Write your answer here...]
+> Documents, Downloads, and projects are directories in this example.
 
 ---
 
@@ -36,20 +36,20 @@ pwd
 ### My Output
 
 ```text
-[Paste your pwd output here]
+/Users/zaymoeyan
 ```
 
 ### What Does `pwd` Mean?
 
-> [Write your answer here...]
+> Print the current working directory
 
 ### What Does the Output Represent?
 
-> [Write your answer here...]
+> The output represents the current working directory.
 
 ### Path Type
 
-> [Absolute or Relative? Explain briefly.]
+> The returned path is an absolute path.
 
 ---
 
@@ -63,9 +63,9 @@ ls
 
 ### Entries from My Directory
 
-1. [entry]
-2. [entry]
-3. [entry]
+1. Applications
+2. Desktop
+3. Documents
 
 ---
 
@@ -77,11 +77,11 @@ ls -l
 
 ### What Changed?
 
-> [Describe the difference...]
+> The output is showing directories with permissions, size, and modification date.
 
 ### Additional Information I Observed
 
-> [Write your observations here...]
+> I Observed files in a long format showing permissions, size, and modification date.
 
 ---
 
@@ -95,16 +95,16 @@ ls -a
 
 ### (a) Did Additional Entries Appear?
 
-> [Yes / No — explain briefly.]
+> Yes. Running ls -a displays additional files and directories that were not visible when using plain ls.
 
 ### (b) Dot-Prefixed Names
 
-> [Explain what names beginning with `.` represent...]
+> On Unix-style systems, any file or directory whose name starts with a dot (.) is a hidden file (or hidden directory).
 
 ### (c) Examples from My Terminal
 
-1. [example]
-2. [example]
+1. .vscode
+2. .m2		
 
 ---
 
@@ -112,12 +112,12 @@ ls -a
 
 ### Filesystem
 
-> [Explain in your own words...]
+> Filesystem is the overall storage structure that the operating system usues to organize and manage all the files and folders stored on the driver.
 
 ### Directory
 
-> [Explain in your own words...]
+> Directory is just the technical word for a folder. It is a named container used to hold files and other directories.
 
 ### Working Directory
 
-> [Explain in your own words...]
+> Working Directory is the specific directory our terminal is currently looking at.
