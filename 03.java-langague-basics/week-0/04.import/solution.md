@@ -1,8 +1,7 @@
 # 📝 Solution: Java Imports
 
-**Student Name:** [Your Name]
-
-**Date:** [YYYY-MM-DD]
+**Student Name:** Min Aung Hla Oo
+**Date:** 2026-08-21
 
 ---
 
@@ -11,15 +10,14 @@
 ### Compile and Run Commands
 
 ```bash
-[compile command]
-
-[run command]
+javac Main.java
+java Main
 ```
 
 ### Program Output
 
 ```text
-[Paste your output]
+Scanner imported using fully qualified name.
 ```
 
 ---
@@ -29,18 +27,18 @@
 ### Import Declaration
 
 ```java
-[Write the import declaration]
+import java.util.Scanner;
 ```
 
 ### Program Output
 
 ```text
-[Paste your output]
+Scanner imported using import.
 ```
 
 ### What Changed?
 
-> [Explain whether program behavior changed or only the way the type name was written.]
+> The program behavior does not change. The `import` declaration only allows us to use the simple name `Scanner` instead of writing the fully qualified name `java.util.Scanner`.
 
 ---
 
@@ -49,28 +47,28 @@
 ### Fully Qualified Name
 
 ```text
-[Answer]
+java.util.Scanner
 ```
 
 ### Simple Name
 
 ```text
-[Answer]
+Scanner
 ```
 
 ### Explanation
 
-> [Explain the difference.]
+> The fully qualified name contains both the package name and the class name. The simple name contains only the class name. An `import` declaration allows Java source code to use the simple name instead of repeatedly writing the fully qualified name.
 
 ---
 
 ## 4. What Does `import` Do?
 
-**Selected Answer:** [1 / 2 / 3 / 4]
+**Selected Answer:** 2
 
 ### Explanation
 
-> [Explain your choice.]
+> `import` allows a class to refer to a type by its simple name instead of using its fully qualified name every time. It does not copy the class into the program or change the package of the class.
 
 ---
 
@@ -79,18 +77,18 @@
 ### `String`
 
 ```text
-Package: [answer]
+Package: java.lang
 ```
 
 ### `System`
 
 ```text
-Package: [answer]
+Package: java.lang
 ```
 
 ### Why Is No Explicit Import Required?
 
-> [Explain.]
+> Java automatically makes the types in the `java.lang` package available to every Java source file. Therefore, classes such as `String`, `System`, `Object`, and `Math` can be used without writing an explicit `import java.lang...` declaration.
 
 ---
 
@@ -98,7 +96,7 @@ Package: [answer]
 
 ### Does `Main` Need to Import `Customer`?
 
-> [Answer and explain.]
+> No. If `Main` and `Customer` belong to the same package, `Main` can use `Customer` directly without an import statement. Types in the same package are automatically accessible by their simple names, subject to normal access-control rules.
 
 ---
 
@@ -114,30 +112,33 @@ import java.util.Scanner;
 public class Main {
 
     public static void main(String[] args) {
+
         Scanner scanner = new Scanner(System.in);
+
     }
+
 }
 ```
 
 ### Package Declaration
 
-> [Answer]
+> `package com.example.demo;` declares that the `Main` class belongs to the `com.example.demo` package.
 
 ### Import Declaration
 
-> [Answer]
+> `import java.util.Scanner;` allows the program to use the simple name `Scanner` instead of `java.util.Scanner`.
 
 ### Class Declaration
 
-> [Answer]
+> `public class Main` declares a public class named `Main`.
 
 ### Main Method
 
-> [Answer]
+> `public static void main(String[] args)` is the entry point of the Java application. The JVM starts the program by calling this method.
 
 ### Statement
 
-> [Answer]
+> `Scanner scanner = new Scanner(System.in);` creates a `Scanner` object that can be used to read input from the standard input stream.
 
 ---
 
@@ -145,23 +146,23 @@ public class Main {
 
 ### `package`
 
-> [What does it tell Java?]
+> It tells Java which package the class belongs to and provides a namespace for organizing types.
 
 ### `import`
 
-> [What does it allow?]
+> It allows a type from another package to be referred to by its simple name.
 
 ### `class`
 
-> [What is being declared?]
+> It declares a Java class, which defines a type that can contain fields, methods, constructors, and other members.
 
 ### `main`
 
-> [What role does it play?]
+> It is the standard entry point for a Java application.
 
 ### Statements
 
-> [What do they represent?]
+> Statements are instructions that tell the program what actions to perform.
 
 ---
 
@@ -183,4 +184,4 @@ import java.util.Scanner;
 Scanner scanner;
 ```
 
-> [Write your explanation here.]
+> Both declarations refer to the same Java type: `java.util.Scanner`. In the first declaration, the fully qualified name is written directly, so Java knows exactly which `Scanner` type is being used. In the second declaration, `import java.util.Scanner;` tells the compiler that the simple name `Scanner` refers to `java.util.Scanner`. Therefore, the `import` changes how the type is written in the source code, not which type is being used.

@@ -1,8 +1,7 @@
 # 📝 Solution: Java Packages
 
-**Student Name:** [Your Name]
-
-**Date:** [YYYY-MM-DD]
+**Student Name:** Min Aung Hla Oo
+**Date:** 2026-08-21
 
 ---
 
@@ -11,13 +10,18 @@
 ### My Directory Structure
 
 ```text
-[Write your structure here]
+JavaPackages/
+└── src/
+    └── com/
+        └── example/
+            └── app/
+                └── Main.java
 ```
 
 ### Package Declaration
 
 ```java
-[Write the package declaration]
+package com.example.app;
 ```
 
 ---
@@ -26,15 +30,17 @@
 
 ### Package Name
 
-> [Answer]
+> `com.example.app`
 
 ### Directory Structure
 
-> [Answer]
+> `com/example/app/`
+
+The directory structure matches the package name. Each dot (`.`) in the package name represents a directory level.
 
 ### Meaning of `.`
 
-> [Explain.]
+> The `.` separates the different levels of a package name. For example, `com.example.app` corresponds to the directories `com/example/app/`.
 
 ---
 
@@ -43,13 +49,17 @@
 ### Command Used
 
 ```bash
-[Write your javac command]
+javac -d out src/com/example/app/Main.java
 ```
 
 ### Generated Class Location
 
 ```text
-[Write the path]
+out/
+└── com/
+    └── example/
+        └── app/
+            └── Main.class
 ```
 
 ---
@@ -59,18 +69,18 @@
 ### Command
 
 ```bash
-[Write your java command]
+java -cp out com.example.app.Main
 ```
 
 ### Output
 
 ```text
-[Paste output]
+Hello from Java Package!
 ```
 
 ### Why Use the Fully Qualified Class Name?
 
-> [Explain.]
+> Because `Main` belongs to the `com.example.app` package, Java needs the fully qualified class name `com.example.app.Main` to identify the class correctly.
 
 ---
 
@@ -86,24 +96,41 @@ com.example.admin.User
 
 ### Same Simple Name?
 
-> [Answer]
+> Yes. Both classes have the simple name `User`.
 
 ### Same Fully Qualified Name?
 
-> [Answer]
+> No. Their fully qualified names are different:
+>
+> - `com.example.customer.User`
+> - `com.example.admin.User`
 
 ### How Does the Package Prevent a Name Collision?
 
-> [Explain.]
+> Packages act as namespaces. They allow classes with the same simple name to exist in different packages without causing a name collision. Java distinguishes them using their fully qualified names.
 
 ---
 
 ## 6. Unnamed Package
 
-> [Explain what happens when no package declaration exists.]
+> When no package declaration exists, the class belongs to the unnamed (default) package. The class can be compiled and run without a package name, but using the unnamed package is generally discouraged for larger applications because it makes organization and reuse more difficult.
 
 ---
 
 ## 7. Mental Model
 
-> [Explain how package, namespace, and directory organization relate to each other.]
+> A **package** is a way of grouping and organizing Java classes. It also works like a **namespace**, allowing classes with the same simple name to coexist as long as they are in different packages.
+>
+> The **directory structure** normally mirrors the package structure. For example:
+>
+> `com.example.app`
+>
+> corresponds to:
+>
+> `com/example/app/`
+>
+> Therefore, a useful mental model is:
+>
+> **Package → Namespace → Directory Organization**
+>
+> Packages organize Java classes, namespaces prevent naming conflicts, and directories provide a physical structure for the source and compiled files.
