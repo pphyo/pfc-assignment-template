@@ -1,7 +1,7 @@
 # 📝 Solution: Files, Content, Search, and Pipelines
 
-**Student Name:** [Your Name]
-**Date:** [YYYY-MM-DD]
+**Student Name:** [Kyaw Zaw Lin]
+**Date:** [2026/08/21]
 
 ---
 
@@ -10,17 +10,17 @@
 ### Commands Used
 
 ```bash
-[command 1]
-[command 2]
-[command 3]
-[command 4]
-[command 5]
+[ cd Documents]
+[ mkdir cli-assignment-04]
+[ mkdir cli-assignment-04/logs]
+[ mkdir cli-assignment-04/backups]
+[ mkdir cli-assignment-04/notes]
 ```
 
 ### `pwd` Output
 
 ```text
-[Paste your output here]
+[/home/kyawg/Documents/cli-assignment-04]
 ```
 
 ### Directory Contents
@@ -36,30 +36,30 @@
 Write the commands in the exact order you used them.
 
 ```bash
-[create notes.txt]
+[touch notes.txt]
 
-[copy notes.txt to backup/notes.txt]
+[cp notes.txt backups/notes.txt]
 
-[copy notes.txt to temp-notes.txt]
+[cp notes.txt temp-notes.txt]
 
-[move temp-notes.txt into notes/]
+[mv temp-notes.txt notes]
 
-[rename it to old-notes.txt]
+[mv notes.txt old-notes.txt]
 
-[create delete-me.txt]
+[touch delete-me.txt]
 
-[delete delete-me.txt]
+[rm delete-me.txt]
 ```
 
 ### Final Check
 
 ```bash
-[Write the commands you used to verify the final files/directories]
+[ls]
 ```
 
 ### Observation
 
-> [Briefly explain the difference between `cp` and `mv`.]
+> [cp is copy and mv is move ]
 
 ---
 
@@ -68,28 +68,37 @@ Write the commands in the exact order you used them.
 ### Commands Used
 
 ```bash
-[Write the command that creates/overwrites notes.txt]
+[ echo "Command Line Notes" > notes.txt]
 
-[Write the append commands here]
+[ echo "pwd shows the current directory
+ls lists files and directories
+cd changes the current directory
+grep searches for matching lines
+" >> notes.txt]
 ```
 
 ### `notes.txt` Content
 
 ```text
-[Paste the output of cat notes.txt]
+[ cat notes.txt
+Command Line Notes
+pwd shows the current directory
+ls lists files and directories
+cd changes the current directory
+grep searches for matching lines]
 ```
 
 ### (a) What Does `>` Do?
 
-> [Write your answer here...]
+> [write a file]
 
 ### (b) What Does `>>` Do?
 
-> [Write your answer here...]
+> [append to a file]
 
 ### (c) What Happens When `>` Is Used on an Existing File?
 
-> [Write your answer here...]
+> [overwrite a file,already exits contents are replaced]
 
 ---
 
@@ -98,9 +107,9 @@ Write the commands in the exact order you used them.
 ### Commands Used
 
 ```bash
-[Write your echo > command here]
+[echo "" > application.log]
 
-[Write your echo >> commands here]
+[echo "" >> applications.log]
 ```
 
 ### Verification
@@ -114,7 +123,15 @@ cat logs/application.log
 Output:
 
 ```text
-[Paste the complete output here]
+[cat logs/application.log
+INFO Application started
+INFO Database connected
+WARN Memory usage is high
+ERROR Payment service unavailable
+INFO Retrying payment
+ERROR Payment retry failed
+WARN Disk space is low
+INFO Application stopped]
 ```
 
 ---
@@ -126,13 +143,15 @@ Output:
 Command:
 
 ```bash
-[Write your command here]
+[head -n3 logs/application.log]
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+[INFO Application started
+INFO Database connected
+WARN Memory usage is high]
 ```
 
 ---
@@ -142,13 +161,15 @@ Output:
 Command:
 
 ```bash
-[Write your command here]
+[tail -n3 logs/application.log]
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+[ERROR Payment retry failed
+WARN Disk space is low
+INFO Application stopped]
 ```
 
 ---
@@ -158,13 +179,13 @@ Output:
 Command:
 
 ```bash
-[Write the command used to open the file]
+[less logs/application.log]
 ```
 
 Search expression:
 
 ```text
-[Write how you searched for ERROR]
+[/ERROR]
 ```
 
 Next match key:
@@ -176,14 +197,14 @@ Next match key:
 Exit key:
 
 ```text
-[Write the key here]
+[q]
 ```
 
 ### Short Explanation
 
 What is the advantage of using `less` instead of `cat` for a very large file?
 
-> [Write your answer here...]
+> [view large file easy]
 
 ---
 
@@ -194,13 +215,14 @@ What is the advantage of using `less` instead of `cat` for a very large file?
 Command:
 
 ```bash
-[Write your command here]
+[ grep -R "ERROR" logs/application.log]
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+[ERROR Payment service unavailable
+ERROR Payment retry failed]
 ```
 
 ---
@@ -210,13 +232,14 @@ Output:
 Command:
 
 ```bash
-[Write your command here]
+[grep -R "WARN" logs/application.log]
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+[WARN Memory usage is high
+WARN Disk space is low]
 ```
 
 ---
@@ -226,13 +249,14 @@ Output:
 Command:
 
 ```bash
-[Write your command here]
+[grep -n "ERROR" logs/application.log]
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+[4:ERROR Payment service unavailable
+6:ERROR Payment retry failed]
 ```
 
 ---
@@ -242,13 +266,13 @@ Output:
 Command:
 
 ```bash
-[Write your command here]
+[grep -c "INFO" logs/application.log]
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+[4]
 ```
 
 ---
@@ -260,13 +284,14 @@ Output:
 Command:
 
 ```bash
-[Write your command here]
+[grep -R "ERROR" logs/application.log > errors.txt]
 ```
 
 ### Initial `errors.txt`
 
 ```text
-[Paste the output of cat errors.txt]
+[ERROR Payment service unavailable
+ERROR Payment retry failed]
 ```
 
 ---
@@ -276,20 +301,23 @@ Command:
 Command:
 
 ```bash
-[Write your command here]
+[ grep -R "WARN" logs/application.log >> errors.txt]
 ```
 
 ### Final `errors.txt`
 
 ```text
-[Paste the final file content here]
+[RROR Payment service unavailable
+ERROR Payment retry failed
+WARN Memory usage is high
+WARN Disk space is low]
 ```
 
 ### Explanation
 
 Why did you use `>>` instead of `>` for the WARN lines?
 
-> [Write your answer here...]
+> [append]
 
 ---
 
@@ -300,13 +328,16 @@ Why did you use `>>` instead of `>` for the WARN lines?
 Command:
 
 ```bash
-[Write your pipeline here]
+[la -la | grep ".txt"]
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+[-rw-r--r-- 1 kyawg kyawg  110 Aug 22 19:26 errors.txt
+-rw-r--r-- 1 kyawg kyawg  149 Aug 21 21:39 notes.txt
+-rw-r--r-- 1 kyawg kyawg    0 Aug 21 21:26 old-notes.txt
+]
 ```
 
 ---
@@ -316,24 +347,26 @@ Output:
 Command:
 
 ```bash
-[Write your pipeline here]
+[cat logs/application.log | grep "E
+RROR"]
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+[ERROR Payment service unavailable
+ERROR Payment retry failed]
 ```
 
 ### Shorter Version
 
 ```bash
-[Write the shorter grep command here]
+[grep "ERROR" logs/application.log]
 ```
 
 ### Why Is `cat` Not Required Here?
 
-> [Write your explanation here...]
+> [grep can read a file directly]
 
 ---
 
@@ -344,21 +377,25 @@ Output:
 Write the commands in the exact order you used them.
 
 ```bash
-[create server.log]
+[ touch logs/sever.log]
 
-[append the remaining lines]
+[ echo "INFO Server started
+ERROR Database unavailable
+INFO Retrying connection
+ERROR Connection timeout
+INFO Server stopped" > logs/sever.log]
 
-[display the file]
+[ cat logs/sever.log]
 
-[display the last 2 lines]
+[tail -n2 logs/sever.log]
 
-[search ERROR lines]
+[ grep "ERROR" logs/sever.log]
 
-[redirect ERROR lines]
+[grep -R "ERROR" logs/sever.log > sever-errors.txt]
 
-[display server-errors.txt]
+[cat sever-errors.txt]
 
-[pipeline for .txt entries]
+[ls -la | grep ".txt"]
 ```
 
 ---
@@ -366,13 +403,18 @@ Write the commands in the exact order you used them.
 ### `server.log`
 
 ```text
-[Paste the final server.log content here]
+[INFO Server started
+ERROR Database unavailable
+INFO Retrying connection
+ERROR Connection timeout
+INFO Server stopped]
 ```
 
 ### `server-errors.txt`
 
 ```text
-[Paste the final server-errors.txt content here]
+[ERROR Database unavailable
+ERROR Connection timeout]
 ```
 
 ---
@@ -381,7 +423,7 @@ Write the commands in the exact order you used them.
 
 ### 1. Which command was the most useful in this assignment?
 
-> [Write your answer here...]
+> [grep]
 
 ### 2. Explain the following workflow in your own words:
 
@@ -394,17 +436,17 @@ command → output → pipe/redirection → another command or file
 ### 3. Complete the Mental Model
 
 ```text
-head = [answer]
+head = [show first 10 lines]
 
-tail = [answer]
+tail = [show last 10 lines]
 
-less = [answer]
+less = [display a file's contents on another page]
 
-grep = [answer]
+grep = [search]
 
-> = [answer]
+> = [Redriect]
 
->> = [answer]
+>> = [Append]
 
-| = [answer]
+| = [pipe]
 ```
