@@ -1,8 +1,8 @@
 # 📝 Solution: Java Source File and Class
 
-**Student Name:** [Your Name]
+**Student Name:** Zay Moe Yan
 
-**Date:** [YYYY-MM-DD]
+**Date:** 2026-08-24
 
 ---
 
@@ -11,32 +11,32 @@
 ### Compile Command
 
 ```bash
-[Write your command here]
+javac Hello.java
 ```
 
 ### Files After Compilation
 
 ```text
-[Write the files you observed]
+Hello.class
 ```
 
 ### Questions
 
 **1. New file created:**
 
-> [Answer]
+> Hello.class
 
 **2. Compiled file extension:**
 
-> [Answer]
+> .class
 
 **3. What does `.java` contain?**
 
-> [Answer]
+> Java code
 
 **4. What does `.class` contain conceptually?**
 
-> [Answer]
+> Byte code
 
 ---
 
@@ -45,18 +45,18 @@
 ### Command
 
 ```bash
-[Write your command]
+java Hello
 ```
 
 ### Output
 
 ```text
-[Paste your output]
+Hello Java
 ```
 
 ### Why `java Hello`?
 
-> [Explain why the class name is supplied instead of `Hello.class`.]
+> Because JVM can only run the file with the ".class" extension.
 
 ---
 
@@ -71,12 +71,15 @@ Demo.java
 ### Compile Result
 
 ```text
-[Paste the compiler message]
+Demo.java:1: error: class Hello is public, should be declared in a file named Hello.java
+public class Hello {
+       ^
+1 error
 ```
 
 ### Explanation
 
-> [Explain why `public class Hello` conflicts with `Demo.java`.]
+> In Java, a public class must be declared in a file with the same name as the class. Therefore, if we have a public class named `Hello`, it must be in a file named `Hello.java`. If we try to compile a public class in a file with a different name (like `Demo.java`), we will get a compilation error.
 
 ---
 
@@ -85,18 +88,18 @@ Demo.java
 ### Compile Command
 
 ```bash
-[Write your command]
+javac Demo.java 
 ```
 
 ### Generated File
 
 ```text
-[Write the generated .class file]
+Hello.class
 ```
 
 ### Explanation
 
-> [Explain what this experiment demonstrates.]
+> In the case of a non-public top-level class, the name of the file does not need to match the class name. Therefore, we can have a class named `Hello` in a file named `Demo.java`, and it will compile successfully, generating `Hello.class`.
 
 ---
 
@@ -105,14 +108,14 @@ Demo.java
 ### Generated Files
 
 ```text
-[class file 1]
-[class file 2]
-[class file 3]
+First.class
+Second.class
+Third.class
 ```
 
 ### Does One Source File Always Produce One Class File?
 
-> [Write your answer.]
+> No, one source file can produce multiple class files if it contains multiple top-level classes.
 
 ---
 
@@ -123,15 +126,15 @@ Hello.java
     ↓
 javac Hello.java
     ↓
-[answer]
+Hello.class
     ↓
 java Hello
     ↓
-[answer]
+Hello Java
     ↓
 Program Output
 ```
 
 ### Explanation
 
-> [Explain the complete compile-and-run flow in your own words.]
+> The flow demonstrates the process of writing a Java program, compiling it, and running it. The source file `Hello.java` is compiled into a bytecode file `Hello.class`, which can then be executed by the Java Virtual Machine (JVM) using the command `java Hello`, resulting in the output "Hello Java".
