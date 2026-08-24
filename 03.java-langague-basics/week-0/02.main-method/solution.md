@@ -1,8 +1,8 @@
 # 📝 Solution: Understanding the main Method
 
-**Student Name:** [Your Name]
+**Student Name:** Zay Moe Yan
 
-**Date:** [YYYY-MM-DD]
+**Date:** 2026-08-24
 
 ---
 
@@ -11,20 +11,21 @@
 ### Commands
 
 ```bash
-[compile command]
+javac Application.java
 
-[run command]
+java Application
 ```
 
 ### Output
 
 ```text
-[Paste output]
+Application started
+Application finished
 ```
 
 ### Entry Point
 
-> [Write your answer.]
+> The `main` method serves as the entry point for the Java application. When the program is executed, the JVM looks for the `main` method to start the execution.
 
 ---
 
@@ -32,11 +33,11 @@
 
 | Part            | Explanation |
 |-----------------|-------------|
-| `public`        | [answer]    |
-| `static`        | [answer]    |
-| `void`          | [answer]    |
-| `main`          | [answer]    |
-| `String[] args` | [answer]    |
+| `public`        | The method is accessible from anywhere. |
+| `static`        | The method belongs to the class, not an instance. |
+| `void`          | The method does not return any value. |
+| `main`          | The name of the entry point method. |
+| `String[] args` | The command-line arguments passed to the program. |
 
 ---
 
@@ -45,22 +46,24 @@
 ### Compile Result
 
 ```text
-[Write what happened]
+no errors
 ```
 
 ### Run Result
 
 ```text
-[Write what happened when you attempted to launch Calculator]
+Error: Main method not found in class Calculator, please define the main method as:
+   public static void main(String[] args)
+or a JavaFX application class must extend javafx.application.Application
 ```
 
 ### Does Every Class Need `main`?
 
-> [Answer]
+> Not every class needs a `main` method. The `main` method is only required for classes that are intended to be executed.
 
 ### Valid Class vs Launchable Class
 
-> [Explain the difference.]
+> A valid class is one that can be compiled without errors, while a launchable class is one that contains a `main` method and can be executed.
 
 ---
 
@@ -69,18 +72,18 @@
 ### `java First`
 
 ```text
-[output]
+First program
 ```
 
 ### `java Second`
 
 ```text
-[output]
+Second program
 ```
 
 ### Can a Project Contain Multiple `main` Methods?
 
-> [Answer and explain.]
+> Yes, a project can contain multiple `main` methods, but only one `main` method is executed at a time, depending on which class is specified when running the program. Each class with a `main` method can serve as a separate entry point for the application.
 
 ---
 
@@ -102,7 +105,7 @@ Program Output
 
 ### Explanation
 
-> [Explain the flow in your own words.]
+> The execution flow starts when the `java` command is invoked with the class name. The JVM loads the specified class, looks for the `main` method, and executes the statements within it, producing the program's output.
 
 ---
 
@@ -110,4 +113,4 @@ Program Output
 
 **Why does every class not need a `main` method?**
 
-> [Write your answer.]
+> Every class does not need a `main` method because not all classes are intended to be executed directly and are defined as entry points. Some classes may serve as utility classes, data models, or components that are used by other classes.
