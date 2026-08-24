@@ -1,7 +1,7 @@
 # 📝 Solution: Permissions, Processes, and Developer Environment
 
-**Student Name:** [Your Name]
-**Date:** [YYYY-MM-DD]
+**Student Name:** [KYAW ZAW LIN]
+**Date:** [2026/08/23]
 
 ---
 
@@ -20,22 +20,22 @@ ls -l hello.sh
 ### `ls -l` Output
 
 ```text
-[Paste your actual output here]
+[-rw-r--r-- 1 kyawg kyawg 36 Aug 23 16:39 hello.sh]
 ```
 
 ### (a) `r`, `w`, and `x`
 
-* `r` = [answer]
-* `w` = [answer]
-* `x` = [answer]
+* `r` = [read]
+* `w` = [write]
+* `x` = [execute]
 
 ### (b) Does the File Have Execute Permission?
 
-> [Write your answer here...]
+> [No]
 
 ### (c) Permission Section
 
-> [Identify the permission section from your output...]
+> [-rw-r--r--]
 
 ---
 
@@ -52,7 +52,7 @@ Command:
 Result:
 
 ```text
-[Write or paste what happened]
+[-bash: ./hello.sh: Permission denied]
 ```
 
 ---
@@ -72,7 +72,7 @@ ls -l hello.sh
 Output:
 
 ```text
-[Paste your output here]
+[-rwxr-xr-x 1 kyawg kyawg 36 Aug 23 16:39 hello.sh]
 ```
 
 ---
@@ -86,16 +86,16 @@ Output:
 Output:
 
 ```text
-[Paste the output here]
+[Hello from the shell script]
 ```
 
 ### (a) What Did `chmod +x` Change?
 
-> [Write your answer here...]
+> [execute permission]
 
 ### (b) Before vs After
 
-> [Explain the difference...]
+> [befor -rw-r--r-- and after -rwxr-xr-x ]
 
 ---
 
@@ -103,15 +103,15 @@ Output:
 
 ### (a) What Is `sudo` Used For?
 
-> [Write your answer here...]
+> [run a command with administrator]
 
 ### (b) Why Should It Be Used Carefully?
 
-> [Write your answer here...]
+> [careless command run with sudo can break the system]
 
 ### (c) Should Every Permission Error Be Solved with `sudo`?
 
-> [Explain your answer...]
+> [No]
 
 ---
 
@@ -126,20 +126,23 @@ ps
 ### Sample Output from My System
 
 ```text
-[Paste several lines from your output here]
+[   PID TTY          TIME CMD
+    323 pts/0    00:00:00 bash
+   4586 pts/0    00:00:00 ps
+k]
 ```
 
 ### (a) What Is a Process?
 
-> [Write your answer here...]
+> [Running instance of a program]
 
 ### (b) What Is a PID?
 
-> [Write your answer here...]
+> [ProcessID]
 
 ### (c) Why Does a Process Need a PID?
 
-> [Write your answer here...]
+> [uniquely identify and manage each process]
 
 ---
 
@@ -153,7 +156,7 @@ ping 127.0.0.1
 
 ### What Happened?
 
-> [Describe the output while the command was running...]
+> [continuously and it dosen't stop its own]
 
 ### Stop Command
 
@@ -163,11 +166,11 @@ Ctrl+C
 
 ### After Pressing `Ctrl+C`
 
-> [Describe what happened...]
+> [running process is stop]
 
 ### Why Is `Ctrl+C` Useful?
 
-> [Write your answer here...]
+> [can stop process immediately]
 
 ---
 
@@ -182,14 +185,14 @@ ping 127.0.0.1
 ### Process Inspection Command
 
 ```bash
-[Write the ps command you used]
+[ps]
 ```
 
 ### Process Found
 
-**Process Name:** [process name]
+**Process Name:** [ ping]
 
-**PID:** [PID]
+**PID:** [ 5174]
 
 ### Observation
 
@@ -202,28 +205,28 @@ ping 127.0.0.1
 ### Process PID
 
 ```text
-[PID]
+[5174]
 ```
 
 ### Command Used
 
 ```bash
-kill [actual PID]
+kill [actual 5174]
 ```
 
 ### Result
 
-> [Describe what happened...]
+> [stopped ping process]
 
 ### `Ctrl+C` vs `kill`
 
 **Ctrl+C:**
 
-> [Explain...]
+> [stop immediately]
 
 **kill PID:**
 
-> [Explain...]
+> [force kill]
 
 ---
 
@@ -240,7 +243,7 @@ echo $HOME
 Output:
 
 ```text
-[Paste your output here]
+[/home/kyawg]
 ```
 
 ### `$USER`
@@ -254,20 +257,20 @@ echo $USER
 Output:
 
 ```text
-[Paste your output here]
+[kyawg]
 ```
 
 ### (a) What Is an Environment Variable?
 
-> [Write your answer here...]
+> [a named value stored by the operating system]
 
 ### (b) What Does `$HOME` Represent?
 
-> [Write your answer here...]
+> [path of current user's home directory]
 
 ### (c) What Does `$USER` Represent?
 
-> [Write your answer here...]
+> [username of currently logged in user]
 
 ---
 
@@ -282,20 +285,21 @@ echo $PATH
 Output:
 
 ```text
-[Paste your PATH here]
+[/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/WindowsApps/MicrosoftCorporationII.WindowsSubsystemForLinux_2.6.1.0_x64__8wekyb3d8bbwe:/mnt/c/Program Files/Eclipse Adoptium/jdk-25.0.3.9-hotspot/bin:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Users/kyawg/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/kyawg/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/kyawg/AppData/Roaming/npm:/mnt/c/Users/kyawg/.lmstudio/bin:/snap/bin
+kyawg@KYAW]
 ```
 
 ### (a) What Is `PATH`?
 
-> [Write your answer here...]
+> [is a list of directories]
 
 ### (b) Why Does It Contain Multiple Directories?
 
-> [Write your answer here...]
+> [different programs are installed in different locations]
 
 ### (c) Directory Separator
 
-> [Write your answer here...]
+> [:]
 
 ---
 
@@ -312,7 +316,7 @@ which ls
 Output:
 
 ```text
-[Paste your output here]
+[/usr/bin/ls]
 ```
 
 ### Developer Tool
@@ -326,12 +330,12 @@ Command:
 Output:
 
 ```text
-[Paste your output here]
+[/usr/bin/java]
 ```
 
 ### (a) What Does `which` Show?
 
-> [Write your answer here...]
+> [full file path of the executable program]
 
 ### (b) Relationship Between `which` and `PATH`
 
@@ -350,12 +354,12 @@ Output:
 Command:
 
 ```bash
-[Write your command here]
+[ls --help]
 ```
 
 Observation:
 
-> [What information did you find?]
+> [quick reference]
 
 ---
 
@@ -364,12 +368,12 @@ Observation:
 Command:
 
 ```bash
-[Write your command here]
+[man ls]
 ```
 
 Observation:
 
-> [What information did you find?]
+> [full manual page]
 
 ---
 
@@ -383,7 +387,7 @@ history
 
 Observation:
 
-> [Describe what was displayed...]
+> [show previously typed commands]
 
 ### (a) Why Use Help Instead of Memorizing Everything?
 
@@ -391,11 +395,11 @@ Observation:
 
 ### (b) Purpose of `man`
 
-> [Write your answer here...]
+> [full detailed]
 
 ### (c) Purpose of `history`
 
-> [Write your answer here...]
+> [previously executed commands]
 
 ---
 
@@ -412,7 +416,7 @@ git --version
 Output:
 
 ```text
-[Paste output or write "Not available on my system."]
+[git version 2.53.0]
 ```
 
 ---
@@ -428,7 +432,9 @@ java --version
 Output:
 
 ```text
-[Paste output or write "Not available on my system."]
+[openjdk 25.0.3 2026-04-21
+OpenJDK Runtime Environment (build 25.0.3+9-2-26.04.2-Ubuntu)
+OpenJDK 64-Bit Server VM (build 25.0.3+9-2-26.04.2-Ubuntu, mixed mode, sharing)]
 ```
 
 ---
@@ -444,7 +450,7 @@ javac --version
 Output:
 
 ```text
-[Paste output or write "Not available on my system."]
+[javac 25.0.3]
 ```
 
 ---
@@ -460,7 +466,10 @@ curl --version
 Output:
 
 ```text
-[Paste output or write "Not available on my system."]
+[curl 8.18.0 (x86_64-pc-linux-gnu) libcurl/8.18.0 OpenSSL/3.5.5 zlib/1.3.1 brotli/1.2.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.2 libssh2/1.11.1 nghttp2/1.68.0 librtmp/2.3 mit-krb5/1.22.1 OpenLDAP/2.6.10
+Release-Date: 2026-01-07, security patched: 8.18.0-1ubuntu2.4
+Protocols: dict file ftp ftps gopher gophers http https imap imaps ipfs ipns ldap ldaps mqtt pop3 pop3s rtmp rtsp scp sftp smb smbs smtp smtps telnet tftp ws wss
+Features: alt-svc AsynchDNS brotli GSS-API HSTS HTTP2 HTTPS-proxy IDN IPv6 Kerberos Largefile libz NTLM PSL SPNEGO SSL threadsafe TLS-SRP UnixSockets zstd]
 ```
 
 ---
@@ -476,14 +485,14 @@ ssh -V
 Output:
 
 ```text
-[Paste output or write "Not available on my system."]
+[OpenSSH_10.2p1 Ubuntu-2ubuntu3.5, OpenSSL 3.5.5 27 Jan 2026]
 ```
 
 ---
 
 ### Why Do Developer Tools Provide CLI Interfaces?
 
-> [Write your answer here...]
+> [for speed and efficiency ...]
 
 ---
 
@@ -492,27 +501,27 @@ Output:
 Write the commands in the exact order you used them.
 
 ```bash
-[go to home directory]
+[cd ~]
 
-[enter cli-assignment-05]
+[cd Documents/cli-assignment-05]
 
-[verify current location]
+[pwd]
 
-[inspect hello.sh permissions]
+[ls -l hello.sh]
 
-[add execute permission if necessary]
+[chmod +x hello.sh]
 
-[execute hello.sh]
+[./hello.sh]
 
-[display HOME]
+[echo $HOME]
 
-[display PATH]
+[echo $PATH]
 
-[find git or java]
+[which java]
 
-[display its version]
+[java --version]
 
-[display command history]
+[history]
 ```
 
 ---
@@ -524,9 +533,9 @@ Write the commands in the exact order you used them.
 Explain the following permission symbols in your own words:
 
 ```text
-r = [answer]
-w = [answer]
-x = [answer]
+r = [read]
+w = [write]
+x = [execute]
 ```
 
 ---
@@ -536,13 +545,13 @@ x = [answer]
 Complete the mental model:
 
 ```text
-Process = [answer]
+Process = []
 
-PID = [answer]
+PID = [process ID]
 
-Ctrl+C = [answer]
+Ctrl+C = [immediately stop]
 
-kill = [answer]
+kill = [force stop]
 ```
 
 ---
@@ -552,13 +561,13 @@ kill = [answer]
 Complete the mental model:
 
 ```text
-Environment Variable = [answer]
+Environment Variable = [name value stored by operatory system]
 
-HOME = [answer]
+HOME = [current user's directory]
 
-PATH = [answer]
+PATH = [list of directores]
 
-which = [answer]
+which = [show  full path of directory  ]
 ```
 
 ---
