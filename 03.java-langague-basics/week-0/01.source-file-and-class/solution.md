@@ -1,8 +1,8 @@
 # 📝 Solution: Java Source File and Class
 
-**Student Name:** [Your Name]
+**Student Name:** [Linn Thant Soe]
 
-**Date:** [YYYY-MM-DD]
+**Date:** [2026-08-24]
 
 ---
 
@@ -11,20 +11,20 @@
 ### Compile Command
 
 ```bash
-[Write your command here]
+[javac Hello.java]
 ```
 
 ### Files After Compilation
 
 ```text
-[Write the files you observed]
+[after compliation  the class file of Hello.java]
 ```
 
 ### Questions
 
 **1. New file created:**
 
-> [Answer]
+> [Hello.class]
 
 **2. Compiled file extension:**
 
@@ -32,11 +32,11 @@
 
 **3. What does `.java` contain?**
 
-> [Answer]
+> [.java file contain our main source code .]
 
 **4. What does `.class` contain conceptually?**
 
-> [Answer]
+> [.class contains bytecode of that java where jvm can excute]
 
 ---
 
@@ -45,18 +45,18 @@
 ### Command
 
 ```bash
-[Write your command]
+[java Hello]
 ```
 
 ### Output
 
 ```text
-[Paste your output]
+[Hello Java]
 ```
 
 ### Why `java Hello`?
 
-> [Explain why the class name is supplied instead of `Hello.class`.]
+> [because in java we can run  the main method name so that not .class file case .]
 
 ---
 
@@ -71,12 +71,13 @@ Demo.java
 ### Compile Result
 
 ```text
-[Paste the compiler message]
+[demo.java:1: error: class Hello is public, should be declared in a file named Hello.java
+public class Hello ]
 ```
 
 ### Explanation
 
-> [Explain why `public class Hello` conflicts with `Demo.java`.]
+> [becuase top-level class must have the same name as source file.]
 
 ---
 
@@ -85,18 +86,18 @@ Demo.java
 ### Compile Command
 
 ```bash
-[Write your command]
+[javac demo.java]
 ```
 
 ### Generated File
 
 ```text
-[Write the generated .class file]
+[Hello.class]
 ```
 
 ### Explanation
 
-> [Explain what this experiment demonstrates.]
+> [ no-public top level classes the source file name don't match with the class name ]
 
 ---
 
@@ -105,14 +106,14 @@ Demo.java
 ### Generated Files
 
 ```text
-[class file 1]
-[class file 2]
-[class file 3]
+[First.class]
+[Second.class]
+[Third.class]
 ```
 
 ### Does One Source File Always Produce One Class File?
 
-> [Write your answer.]
+> [no ,one source file always procude one class file  we create class method tht complies classfile]
 
 ---
 
@@ -134,4 +135,4 @@ Program Output
 
 ### Explanation
 
-> [Explain the complete compile-and-run flow in your own words.]
+> [Hello.java we build that java file and complie that javac Hello.java and  that code class file and jvm excute that class file and when we run java Hello we got our source code .]
