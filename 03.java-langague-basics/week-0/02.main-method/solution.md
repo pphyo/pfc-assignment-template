@@ -1,8 +1,8 @@
 # 📝 Solution: Understanding the main Method
 
-**Student Name:** [Your Name]
+**Student Name:** [linn thant soe ]
 
-**Date:** [YYYY-MM-DD]
+**Date:** [2026-08-24]
 
 ---
 
@@ -11,20 +11,21 @@
 ### Commands
 
 ```bash
-[compile command]
+[javac Application.java]
 
-[run command]
+[java Application]
 ```
 
 ### Output
 
 ```text
-[Paste output]
+[Application started
+Application finished]
 ```
 
 ### Entry Point
 
-> [Write your answer.]
+> [main method]
 
 ---
 
@@ -32,11 +33,11 @@
 
 | Part            | Explanation |
 |-----------------|-------------|
-| `public`        | [answer]    |
-| `static`        | [answer]    |
-| `void`          | [answer]    |
-| `main`          | [answer]    |
-| `String[] args` | [answer]    |
+| `public`        | [Allows Java to access the method from outside the class.]    |
+| `static`        | [allow java to call main ]    |
+| `void`          | [no return value ]    |
+| `main`          | [the essential method to run java]    |
+| `String[] args` | [arrays string with argument]    |
 
 ---
 
@@ -45,22 +46,22 @@
 ### Compile Result
 
 ```text
-[Write what happened]
+[that is complie]
 ```
 
 ### Run Result
 
 ```text
-[Write what happened when you attempted to launch Calculator]
+[Error: Main method not found in class Calculator]
 ```
 
 ### Does Every Class Need `main`?
 
-> [Answer]
+> [no every class doesn't need main because that is ok for only one main method ]
 
 ### Valid Class vs Launchable Class
 
-> [Explain the difference.]
+> [valid java class are the class without main  but that can't run . Launchable class is   launched directly with java class name.]
 
 ---
 
@@ -69,18 +70,18 @@
 ### `java First`
 
 ```text
-[output]
+[First program]
 ```
 
 ### `java Second`
 
 ```text
-[output]
+[Second program]
 ```
 
 ### Can a Project Contain Multiple `main` Methods?
 
-> [Answer and explain.]
+> [a project contain multiple 'main; methods that is not allowed and we got errror]
 
 ---
 
@@ -102,7 +103,7 @@ Program Output
 
 ### Explanation
 
-> [Explain the flow in your own words.]
+> [java Application and we complie that and jvm starts and then application class is load and main method is excute that time innside main method the system.out.println excute and get output]
 
 ---
 
@@ -110,4 +111,4 @@ Program Output
 
 **Why does every class not need a `main` method?**
 
-> [Write your answer.]
+> [evey calss not need a main method beacause only one method launch with java is enough and that method is main method .]

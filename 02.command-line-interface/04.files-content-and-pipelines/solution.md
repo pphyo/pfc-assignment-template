@@ -1,7 +1,7 @@
 # 📝 Solution: Files, Content, Search, and Pipelines
 
-**Student Name:** [Your Name]
-**Date:** [YYYY-MM-DD]
+**Student Name:** [Linn Thant Soe]
+**Date:** [2026-08-22]
 
 ---
 
@@ -10,23 +10,23 @@
 ### Commands Used
 
 ```bash
-[command 1]
-[command 2]
-[command 3]
-[command 4]
-[command 5]
+[ mkdir cli-assigiment-04]
+[cd cli-assigiment-04]
+[mkdir logs notes backup]
+[pwd]
+[ls]
 ```
 
 ### `pwd` Output
 
 ```text
-[Paste your output here]
+[/mnt/host/d/cli-assigiment-04]
 ```
 
 ### Directory Contents
 
 ```text
-[Paste or describe your ls output here]
+[backup  logs    notes]
 ```
 
 ---
@@ -54,12 +54,24 @@ Write the commands in the exact order you used them.
 ### Final Check
 
 ```bash
-[Write the commands you used to verify the final files/directories]
+[touch notes.txt
+
+cp notes.txt backup/notes.txt
+
+cp notes.txt temp-notes.txt
+
+mv temp-notes.txt notes/
+
+mv notes/temp-notes.txt notes/old-notes.txt
+
+touch delete-me.txt
+
+rm delete-me.txt]
 ```
 
 ### Observation
 
-> [Briefly explain the difference between `cp` and `mv`.]
+> [the difference between 'cp' and 'mv' is cp is copy and that is copy from original file and don't remove the original make a clone like that original  and mv is move and that is change position and don't clone two.]
 
 ---
 
@@ -68,28 +80,28 @@ Write the commands in the exact order you used them.
 ### Commands Used
 
 ```bash
-[Write the command that creates/overwrites notes.txt]
+[echo "Command Lines Notes" > notes.txt]
 
-[Write the append commands here]
+[echo "Command Line Notes" >> notes.txt]
 ```
 
 ### `notes.txt` Content
 
 ```text
-[Paste the output of cat notes.txt]
+[Command Lines Notes]
 ```
 
 ### (a) What Does `>` Do?
 
-> [Write your answer here...]
+> [> that make create a file but overwrite.]
 
 ### (b) What Does `>>` Do?
 
-> [Write your answer here...]
+> [that make append the file ]
 
 ### (c) What Happens When `>` Is Used on an Existing File?
 
-> [Write your answer here...]
+> [That can casuse overwrite and u will never see the first output what you write!]
 
 ---
 
@@ -98,9 +110,9 @@ Write the commands in the exact order you used them.
 ### Commands Used
 
 ```bash
-[Write your echo > command here]
+[echo "That is logs" >logs/appkication.log]
 
-[Write your echo >> commands here]
+[echo "That can make error !" >> logs/application.log]
 ```
 
 ### Verification
@@ -114,7 +126,10 @@ cat logs/application.log
 Output:
 
 ```text
-[Paste the complete output here]
+[That can make a error !
+WARN Disk space is low
+INFO Application stopped
+here is one]
 ```
 
 ---
@@ -126,13 +141,15 @@ Output:
 Command:
 
 ```bash
-[Write your command here]
+[head -n 3 logs/application.log]
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+[That can make a error !
+WARN Disk space is low
+INFO Application stopped]
 ```
 
 ---
@@ -142,13 +159,15 @@ Output:
 Command:
 
 ```bash
-[Write your command here]
+[tail -n 3 logs/application.log]
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+[WARN Disk space is low
+INFO Application stopped
+here is one]
 ```
 
 ---
@@ -158,25 +177,25 @@ Output:
 Command:
 
 ```bash
-[Write the command used to open the file]
+[less logs/application.log]
 ```
 
 Search expression:
 
 ```text
-[Write how you searched for ERROR]
+[/ERROR]
 ```
 
 Next match key:
 
 ```text
-[Write the key here]
+[n]
 ```
 
 Exit key:
 
 ```text
-[Write the key here]
+[q]
 ```
 
 ### Short Explanation
@@ -194,13 +213,13 @@ What is the advantage of using `less` instead of `cat` for a very large file?
 Command:
 
 ```bash
-[Write your command here]
+[grep "ERROR" logs/application.log ]
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+[ERROR are here !]
 ```
 
 ---
@@ -210,13 +229,13 @@ Output:
 Command:
 
 ```bash
-[Write your command here]
+[grep "WARN" logs/application.log]
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+[WARN Disk space is low]
 ```
 
 ---
@@ -226,13 +245,13 @@ Output:
 Command:
 
 ```bash
-[Write your command here]
+[grep -n "ERROR" logs/application.log]
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+[6:ERROR are here !]
 ```
 
 ---
@@ -242,13 +261,13 @@ Output:
 Command:
 
 ```bash
-[Write your command here]
+[ grep -c "INFO" logs/application.log]
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+[1]
 ```
 
 ---
@@ -260,13 +279,13 @@ Output:
 Command:
 
 ```bash
-[Write your command here]
+[grep "ERROR" logs/application.log > errors.txt]
 ```
 
 ### Initial `errors.txt`
 
 ```text
-[Paste the output of cat errors.txt]
+[ERROR are here !]
 ```
 
 ---
@@ -276,20 +295,21 @@ Command:
 Command:
 
 ```bash
-[Write your command here]
+[grep "WARN" logs/application.log >> errors.txt]
 ```
 
 ### Final `errors.txt`
 
 ```text
-[Paste the final file content here]
+[ERROR are here !
+WARN Disk space is low]
 ```
 
 ### Explanation
 
 Why did you use `>>` instead of `>` for the WARN lines?
 
-> [Write your answer here...]
+> [becuase i don't want to lose the Error earlier i  grep comand output .]
 
 ---
 
@@ -300,13 +320,16 @@ Why did you use `>>` instead of `>` for the WARN lines?
 Command:
 
 ```bash
-[Write your pipeline here]
+[ls -la | grep ".txt"]
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+[-rw-r--r--    1 root     root            26 Aug 22 15:48 error.txt
+-rw-r--r--    1 root     root            40 Aug 22 16:04 errors.txt
+-rw-r--r--    1 root     root            20 Aug 22 09:31 notes.txt
+-rw-r--r--    1 root     root            17 Aug 22 16:01 test.txt]
 ```
 
 ---
@@ -316,24 +339,24 @@ Output:
 Command:
 
 ```bash
-[Write your pipeline here]
+[cat logs/application.log | grep "ERROR"]
 ```
 
 Output:
 
 ```text
-[Paste the output here]
+[ERROR are here !]
 ```
 
 ### Shorter Version
 
 ```bash
-[Write the shorter grep command here]
+[grep "ERROR" logs/application.log]
 ```
 
 ### Why Is `cat` Not Required Here?
 
-> [Write your explanation here...]
+> [because grep can read file directly ]
 
 ---
 
@@ -366,13 +389,22 @@ Write the commands in the exact order you used them.
 ### `server.log`
 
 ```text
-[Paste the final server.log content here]
+[cat server.log
+tail -n 2 server.log
+grep "ERROR" server.log
+grep "ERROR" server.log > server-errors.txt
+cat server-errors.txt
+ls -la |grep .txt]
 ```
 
 ### `server-errors.txt`
 
 ```text
-[Paste the final server-errors.txt content here]
+[echo "INFO Server started" > server.log
+echo "ERROR Database unavailable" >> server.log
+echo "INFO Retrying connection" >> server.log
+echo "ERROR Connection timeout" >> server.log
+echo "INFO Server stopped" >> server.log]
 ```
 
 ---
@@ -381,7 +413,7 @@ Write the commands in the exact order you used them.
 
 ### 1. Which command was the most useful in this assignment?
 
-> [Write your answer here...]
+> [grep . because that is most useful command not only in this assignment but also in linux]
 
 ### 2. Explain the following workflow in your own words:
 
@@ -389,22 +421,22 @@ Write the commands in the exact order you used them.
 command → output → pipe/redirection → another command or file
 ```
 
-> [Write your explanation here...]
+> [write command and that give output and we want to move that output to other file or command !]
 
 ### 3. Complete the Mental Model
 
 ```text
-head = [answer]
+head = [show the first line]
 
-tail = [answer]
+tail = [show the last line]
 
-less = [answer]
+less = [read the file or display the file ]
 
-grep = [answer]
+grep = [find the word or search the words]
 
-> = [answer]
+> = [overwrite]
 
->> = [answer]
+>> = [append]
 
-| = [answer]
+| = [linking command]
 ```
