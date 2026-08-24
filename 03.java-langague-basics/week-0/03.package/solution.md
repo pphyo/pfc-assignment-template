@@ -1,8 +1,8 @@
 # 📝 Solution: Java Packages
 
-**Student Name:** [Your Name]
+**Student Name:** Zay Moe Yan
 
-**Date:** [YYYY-MM-DD]
+**Date:** 2026-08-24
 
 ---
 
@@ -11,13 +11,17 @@
 ### My Directory Structure
 
 ```text
-[Write your structure here]
+src/
+└── com/
+    └── example/
+        └── app/
+            └── Main.java
 ```
 
 ### Package Declaration
 
 ```java
-[Write the package declaration]
+package com.example.app;
 ```
 
 ---
@@ -26,15 +30,15 @@
 
 ### Package Name
 
-> [Answer]
+> com.example.app
 
 ### Directory Structure
 
-> [Answer]
+> com/example/app
 
 ### Meaning of `.`
 
-> [Explain.]
+> The `.` in the package name represents the directory hierarchy. For example, `com.example.app` corresponds to the directory path `com/example/app`.
 
 ---
 
@@ -43,13 +47,13 @@
 ### Command Used
 
 ```bash
-[Write your javac command]
+javac com/example/app/Main.java 
 ```
 
 ### Generated Class Location
 
 ```text
-[Write the path]
+com/example/app/Main.class
 ```
 
 ---
@@ -59,18 +63,18 @@
 ### Command
 
 ```bash
-[Write your java command]
+java com.example.app.Main
 ```
 
 ### Output
 
 ```text
-[Paste output]
+Hello from com.example.app
 ```
 
 ### Why Use the Fully Qualified Class Name?
 
-> [Explain.]
+> The fully qualified class name specifies the exact location of the class within the package hierarchy, ensuring that the JVM can find and run the correct class.
 
 ---
 
@@ -86,24 +90,24 @@ com.example.admin.User
 
 ### Same Simple Name?
 
-> [Answer]
+> Yes, both classes have the same simple name: `User`.
 
 ### Same Fully Qualified Name?
 
-> [Answer]
+> No, they have different fully qualified names: `com.example.customer.User` and `com.example.admin.User`.
 
 ### How Does the Package Prevent a Name Collision?
 
-> [Explain.]
+> The package structure acts as a namespace, allowing classes with the same simple name to coexist without conflict. By organizing classes into different packages, each class can be uniquely identified by its fully qualified name, preventing naming collisions.
 
 ---
 
 ## 6. Unnamed Package
 
-> [Explain what happens when no package declaration exists.]
+> When no package declaration exists, the class belongs to the unnamed package. Classes in the unnamed package cannot be imported by classes in named packages.
 
 ---
 
 ## 7. Mental Model
 
-> [Explain how package, namespace, and directory organization relate to each other.]
+> This mental model helps understand how packages organize code, provide namespaces, and relate to the directory structure.
