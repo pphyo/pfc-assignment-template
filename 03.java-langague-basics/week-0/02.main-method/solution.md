@@ -11,20 +11,21 @@
 ### Commands
 
 ```bash
-[compile command]
+[javac Application.java]
 
-[run command]
+[java Application]
 ```
 
 ### Output
 
 ```text
-[Paste output]
+[Application started
+Application finished]
 ```
 
 ### Entry Point
 
-> [Write your answer.]
+> [public static void main(String[] args)]
 
 ---
 
@@ -32,7 +33,7 @@
 
 | Part            | Explanation |
 |-----------------|-------------|
-| `public`        | [answer]    |
+| `public`        | [visible form outside the class]    |
 | `static`        | [answer]    |
 | `void`          | [answer]    |
 | `main`          | [answer]    |
@@ -45,22 +46,22 @@
 ### Compile Result
 
 ```text
-[Write what happened]
+[successfully with no errors]
 ```
 
 ### Run Result
 
 ```text
-[Write what happened when you attempted to launch Calculator]
+[fail]
 ```
 
 ### Does Every Class Need `main`?
 
-> [Answer]
+> [No]
 
 ### Valid Class vs Launchable Class
 
-> [Explain the difference.]
+> [..]
 
 ---
 
@@ -69,18 +70,18 @@
 ### `java First`
 
 ```text
-[output]
+[First program]
 ```
 
 ### `java Second`
 
 ```text
-[output]
+[Second program]
 ```
 
 ### Can a Project Contain Multiple `main` Methods?
 
-> [Answer and explain.]
+> [Yes , ]
 
 ---
 
@@ -102,7 +103,7 @@ Program Output
 
 ### Explanation
 
-> [Explain the flow in your own words.]
+> [..]
 
 ---
 
@@ -110,4 +111,4 @@ Program Output
 
 **Why does every class not need a `main` method?**
 
-> [Write your answer.]
+> [..]

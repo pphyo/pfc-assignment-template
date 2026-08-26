@@ -1,8 +1,8 @@
 # 📝 Solution: Java Packages
 
-**Student Name:** [Your Name]
+**Student Name:** [Kyaw Zaw Lin]
 
-**Date:** [YYYY-MM-DD]
+**Date:** [2026/08/26]
 
 ---
 
@@ -11,13 +11,13 @@
 ### My Directory Structure
 
 ```text
-[Write your structure here]
+[src/com/example/app/Main.java]
 ```
 
 ### Package Declaration
 
 ```java
-[Write the package declaration]
+[package com.example.app;]
 ```
 
 ---
@@ -26,15 +26,15 @@
 
 ### Package Name
 
-> [Answer]
+> [com.example.app]
 
 ### Directory Structure
 
-> [Answer]
+> [src/com/example/app/Main.java]
 
 ### Meaning of `.`
 
-> [Explain.]
+> [com > example > app > Main]
 
 ---
 
@@ -43,13 +43,13 @@
 ### Command Used
 
 ```bash
-[Write your javac command]
+[javac src/com/example/app/Main.java]
 ```
 
 ### Generated Class Location
 
 ```text
-[Write the path]
+[ src/com/example/app/Main.class]
 ```
 
 ---
@@ -59,18 +59,18 @@
 ### Command
 
 ```bash
-[Write your java command]
+[ java com.example.app.Main]
 ```
 
 ### Output
 
 ```text
-[Paste output]
+[Hello from com.example.app]
 ```
 
 ### Why Use the Fully Qualified Class Name?
 
-> [Explain.]
+> [For complete identify]
 
 ---
 
@@ -86,11 +86,11 @@ com.example.admin.User
 
 ### Same Simple Name?
 
-> [Answer]
+> [Yes]
 
 ### Same Fully Qualified Name?
 
-> [Answer]
+> [No]
 
 ### How Does the Package Prevent a Name Collision?
 
