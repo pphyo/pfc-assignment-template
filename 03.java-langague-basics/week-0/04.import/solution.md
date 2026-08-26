@@ -11,15 +11,17 @@
 ### Compile and Run Commands
 
 ```bash
-[compile command]
+[ javac com/example/app/Main.java]
 
-[run command]
+[java com.example.app.Main
+Enter your name: Kyaw]
 ```
 
 ### Program Output
 
 ```text
-[Paste your output]
+[Enter your name: Kyaw
+Hello, Kyaw]
 ```
 
 ---
@@ -35,12 +37,13 @@
 ### Program Output
 
 ```text
-[Paste your output]
+[Enter your name: kyaw
+Hello, kyaw]
 ```
 
 ### What Changed?
 
-> [Explain whether program behavior changed or only the way the type name was written.]
+> [No,it didn't change and without import you must always write the fully qualified name.]
 
 ---
 
@@ -49,24 +52,24 @@
 ### Fully Qualified Name
 
 ```text
-[Answer]
+[java.util.Scanner]
 ```
 
 ### Simple Name
 
 ```text
-[Answer]
+[Scanner]
 ```
 
 ### Explanation
 
-> [Explain the difference.]
+> [simple name is short , covenient and fully qualified name is longer , but unique and without import]
 
 ---
 
 ## 4. What Does `import` Do?
 
-**Selected Answer:** [1 / 2 / 3 / 4]
+**Selected Answer:** [ 4]
 
 ### Explanation
 
@@ -79,18 +82,18 @@
 ### `String`
 
 ```text
-Package: [answer]
+Package: [java.lang.String]
 ```
 
 ### `System`
 
 ```text
-Package: [answer]
+Package: [java.lang.System]
 ```
 
 ### Why Is No Explicit Import Required?
 
-> [Explain.]
+> [java automatically imports the java.lang package]
 
 ---
 
@@ -98,7 +101,7 @@ Package: [answer]
 
 ### Does `Main` Need to Import `Customer`?
 
-> [Answer and explain.]
+> [No , because they are in the same package.]
 
 ---
 
@@ -121,23 +124,23 @@ public class Main {
 
 ### Package Declaration
 
-> [Answer]
+> [com.example.demo]
 
 ### Import Declaration
 
-> [Answer]
+> [java.util.Scanner]
 
 ### Class Declaration
 
-> [Answer]
+> [public class Main]
 
 ### Main Method
 
-> [Answer]
+> [public static void main]
 
 ### Statement
 
-> [Answer]
+> [Scanner scanner = new Scanner(System.in);]
 
 ---
 
@@ -145,11 +148,11 @@ public class Main {
 
 ### `package`
 
-> [What does it tell Java?]
+> [the package the class belongs to.]
 
 ### `import`
 
-> [What does it allow?]
+> [allow to use class from another package]
 
 ### `class`
 
@@ -157,11 +160,11 @@ public class Main {
 
 ### `main`
 
-> [What role does it play?]
+> [for execution]
 
 ### Statements
 
-> [What do they represent?]
+> [tell the program what to do.]
 
 ---
 
@@ -183,4 +186,4 @@ import java.util.Scanner;
 Scanner scanner;
 ```
 
-> [Write your explanation here.]
+> [fully qualified name and short name]

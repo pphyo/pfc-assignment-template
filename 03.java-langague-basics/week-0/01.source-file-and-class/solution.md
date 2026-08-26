@@ -1,8 +1,8 @@
 # 📝 Solution: Java Source File and Class
 
-**Student Name:** [Your Name]
+**Student Name:** [KYAW ZAW LIN]
 
-**Date:** [YYYY-MM-DD]
+**Date:** [2026/08/24]
 
 ---
 
@@ -11,32 +11,32 @@
 ### Compile Command
 
 ```bash
-[Write your command here]
+[javac Hello.java]
 ```
 
 ### Files After Compilation
 
 ```text
-[Write the files you observed]
+[Hello.class]
 ```
 
 ### Questions
 
 **1. New file created:**
 
-> [Answer]
+> [Hello.class]
 
 **2. Compiled file extension:**
 
-> [Answer]
+> [.class]
 
 **3. What does `.java` contain?**
 
-> [Answer]
+> [human readable source code]
 
 **4. What does `.class` contain conceptually?**
 
-> [Answer]
+> [java byte code]
 
 ---
 
@@ -45,18 +45,18 @@
 ### Command
 
 ```bash
-[Write your command]
+[java Hello.java]
 ```
 
 ### Output
 
 ```text
-[Paste your output]
+[Hello Java]
 ```
 
 ### Why `java Hello`?
 
-> [Explain why the class name is supplied instead of `Hello.class`.]
+> [.class is a compiled file]
 
 ---
 
@@ -71,12 +71,12 @@ Demo.java
 ### Compile Result
 
 ```text
-[Paste the compiler message]
+[Demo.java:1: error: class Hello is public, should be declared in a file named Hello.java]
 ```
 
 ### Explanation
 
-> [Explain why `public class Hello` conflicts with `Demo.java`.]
+> [not the same  public class name and source file name]
 
 ---
 
@@ -85,18 +85,18 @@ Demo.java
 ### Compile Command
 
 ```bash
-[Write your command]
+[javac Demo.java]
 ```
 
 ### Generated File
 
 ```text
-[Write the generated .class file]
+[Hello.class]
 ```
 
 ### Explanation
 
-> [Explain what this experiment demonstrates.]
+> [file name must match the class name is only applies to public class]
 
 ---
 
@@ -105,14 +105,14 @@ Demo.java
 ### Generated Files
 
 ```text
-[class file 1]
-[class file 2]
-[class file 3]
+[First.class]
+[Second.class]
+[Third.class]
 ```
 
 ### Does One Source File Always Produce One Class File?
 
-> [Write your answer.]
+> [one source file can produce multiple .class file]
 
 ---
 
@@ -123,11 +123,11 @@ Hello.java
     ↓
 javac Hello.java
     ↓
-[answer]
+[Hello.class]
     ↓
 java Hello
     ↓
-[answer]
+[Hello]
     ↓
 Program Output
 ```
