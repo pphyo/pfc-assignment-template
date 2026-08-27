@@ -1,7 +1,7 @@
 # 📝 Solution: Filesystem Tree and Your Current Location
 
-**Student Name:** [Your Name]  
-**Date:** [YYYY-MM-DD]
+**Student Name:** [Hein Khant Lin]  
+**Date:** [2004-03-19]
 
 ---
 
@@ -9,19 +9,19 @@
 
 ### (a) What does `/` represent?
 
-> [Write your answer here...]
+> [/ represents the Root Directory, which is the top-level directory of the Linux/Unix filesystem. All other directories and files are organized under it.]
 
 ### (b) Parent Directory of `student`
 
-> [Write your answer here...]
+> [The parent directory of student is the directory directly above it in the filesystem tree. For example, if the path is /home/student, then the parent directory is /home.]
 
 ### (c) Absolute Path to `projects`
 
-> [Write the path here...]
+> [/home/student/projects]
 
 ### (d) Documents, Downloads, and projects
 
-> [Write your answer here...]
+> [Documents and Downloads are directories located inside the student directory. The projects directory is also located inside student. They are considered sibling directories because they share the same parent directory.]
 
 ---
 
@@ -36,20 +36,20 @@ pwd
 ### My Output
 
 ```text
-[Paste your pwd output here]
+[/home/student]
 ```
 
 ### What Does `pwd` Mean?
 
-> [Write your answer here...]
+> [pwd stands for Print Working Directory.]
 
 ### What Does the Output Represent?
 
-> [Write your answer here...]
+> [The output represents the full path of the directory where the user is currently working in the terminal.]
 
 ### Path Type
 
-> [Absolute or Relative? Explain briefly.]
+> [This is an absolute path because it starts from the Root Directory (/) and shows the complete location of the directory.]
 
 ---
 
@@ -63,9 +63,9 @@ ls
 
 ### Entries from My Directory
 
-1. [entry]
-2. [entry]
-3. [entry]
+1. [Documents]
+2. [Downloads]
+3. [projects]
 
 ---
 
@@ -77,11 +77,11 @@ ls -l
 
 ### What Changed?
 
-> [Describe the difference...]
+> [The ls -l command displays the files and directories in a detailed list format instead of showing only their names.]
 
 ### Additional Information I Observed
 
-> [Write your observations here...]
+> [Additional information includes file permissions, the number of links, the owner, the group, the file size, and the last modification date and time.]
 
 ---
 
@@ -95,16 +95,16 @@ ls -a
 
 ### (a) Did Additional Entries Appear?
 
-> [Yes / No — explain briefly.]
+> [Yes. Additional entries appeared because ls -a displays hidden files and directories that are normally not shown by the regular ls command.]
 
 ### (b) Dot-Prefixed Names
 
-> [Explain what names beginning with `.` represent...]
+> [Names beginning with a dot (.) are usually hidden files or directories in Linux and Unix-like operating systems. They often contain configuration or system settings.]
 
 ### (c) Examples from My Terminal
 
-1. [example]
-2. [example]
+1. [.bashrc]
+2. [.profile]
 
 ---
 
@@ -112,12 +112,12 @@ ls -a
 
 ### Filesystem
 
-> [Explain in your own words...]
+> [A filesystem is the overall structure used by an operating system to organize, store, and manage files and directories. In Linux, everything is organized in a tree-like structure starting from the Root Directory (/).]
 
 ### Directory
 
-> [Explain in your own words...]
+> [A directory is a container used to organize and store files and other directories. It is also commonly called a folder.]
 
 ### Working Directory
 
-> [Explain in your own words...]
+> [A working directory is the directory where the user is currently located and performing commands in the terminal.]
