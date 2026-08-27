@@ -1,7 +1,7 @@
 # 📝 Solution: Filesystem Navigation
 
-**Student Name:** [Your Name]
-**Date:** [YYYY-MM-DD]
+**Student Name:** [Hein Khant Lin]
+**Date:** [2004-03-19]
 
 ---
 
@@ -17,22 +17,22 @@ pwd
 ### Output
 
 ```text
-[Paste your pwd output here]
+[/home/user]
 ```
 
 ### What Does `~` Represent?
 
-> [Write your answer here...]
+> [~ represents the user's Home Directory. The command cd ~ takes me directly to my Home Directory.]
 
 ### Why Verify with `pwd`?
 
-> [Write your answer here...]
+> [I use pwd to verify my current location and confirm that I am in my Home Directory.]
 
 ---
 
 ## 2. Navigate into an Existing Directory
 
-**Selected Directory:** [directory name]
+**Selected Directory:** [Downloads]
 
 **Command Used:**
 
@@ -43,7 +43,7 @@ pwd
 **Result of `pwd`:**
 
 ```text
-[Paste your output here]
+[/home/user/Downloads]
 ```
 
 ---
@@ -58,12 +58,12 @@ cd ..
 
 ### What Does `..` Represent?
 
-> [Write your answer here...]
+> [.. represents the Parent Directory, which is the directory one level above the current directory.]
 
 ### Location After Moving Back
 
 ```text
-[Paste your pwd output here]
+[/home/user ]
 ```
 
 ---
@@ -73,18 +73,18 @@ cd ..
 ### My Home Directory
 
 ```text
-[Paste your home directory absolute path here]
+[/home/user]
 ```
 
 ### Absolute `cd` Command Used
 
 ```bash
-[Write the command here]
+[cd /home/user]
 ```
 
 ### Why Is This an Absolute Path?
 
-> [Write your explanation here...]
+> [This is an absolute path because it starts from the Root Directory / and shows the complete path to my Home Directory.]
 
 ---
 
@@ -93,12 +93,12 @@ cd ..
 ### Relative `cd` Command Used
 
 ```bash
-[Write your command here]
+[cd Downloads]
 ```
 
 ### Why Is This a Relative Path?
 
-> [Write your explanation here...]
+> [Downloads is a relative path because it does not start with /. It uses my current directory as the starting point.]
 
 ---
 
@@ -106,14 +106,14 @@ cd ..
 
 | Symbol | Meaning  |
 |--------|----------|
-| `/`    | [answer] |
-| `~`    | [answer] |
-| `.`    | [answer] |
-| `..`   | [answer] |
+| `/`    | [Root Directory] |
+| `~`    | [Home Directory] |
+| `.`    | [Current Directory] |
+| `..`   | [Parent Directory] |
 
 ### Difference Between `.` and `..`
 
-> [Write your answer here...]
+> [. represents the current directory, so cd . keeps me in the same location. .. represents the parent directory, so cd .. moves me up one directory.]
 
 ---
 
@@ -122,24 +122,24 @@ cd ..
 Write the commands in the exact order you used them.
 
 ```bash
-[command 1]
-[command 2]
-[command 3]
-[command 4]
-[command 5]
-[command 6]
-[command 7]
-[command 8]
+[cd ~]
+[pwd]
+[cd Downloads]
+[pwd]
+[cd ..]
+[pwd]
+[cd /home/user/Downloads]
+[pwd]
 ```
 
 ### Final Location
 
 ```text
-[Paste the final pwd output here]
+[/home/user/Downloads]
 ```
 
 ### Short Reflection
 
 Which navigation command or path symbol was the most useful to you, and why?
 
-> [Write your answer here...]
+> [The .. symbol was the most useful to me because it allows me to quickly move back to the parent directory without typing the complete path. It makes navigating through directories easier and faster.]

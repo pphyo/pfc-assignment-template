@@ -1,7 +1,7 @@
 # 📝 Solution: Permissions, Processes, and Developer Environment
 
-**Student Name:** [Your Name]
-**Date:** [YYYY-MM-DD]
+**Student Name:** [Hein Khant Lin]
+**Date:** [2004-03-19]
 
 ---
 
@@ -20,22 +20,22 @@ ls -l hello.sh
 ### `ls -l` Output
 
 ```text
-[Paste your actual output here]
+[-rw-r--r-- 1 user user 35 Aug 20 10:00 hello.sh]
 ```
 
 ### (a) `r`, `w`, and `x`
 
-* `r` = [answer]
-* `w` = [answer]
-* `x` = [answer]
+* `r` = [Read permission]
+* `w` = [Write permission]
+* `x` = [Execute permission]
 
 ### (b) Does the File Have Execute Permission?
 
-> [Write your answer here...]
+> [No. The file does not have execute permission because there is no x in its permission section.]
 
 ### (c) Permission Section
 
-> [Identify the permission section from your output...]
+> [The permission section is -rw-r--r--. The first - means it is a regular file. The next three characters rw- are the owner's permissions.]
 
 ---
 
@@ -52,7 +52,7 @@ Command:
 Result:
 
 ```text
-[Write or paste what happened]
+[bash: ./hello.sh: Permission denied]
 ```
 
 ---
@@ -72,7 +72,7 @@ ls -l hello.sh
 Output:
 
 ```text
-[Paste your output here]
+[-rwxr-xr-x 1 user user 35 Aug 20 10:00 hello.sh]
 ```
 
 ---
@@ -86,16 +86,16 @@ Output:
 Output:
 
 ```text
-[Paste the output here]
+[Hello from the shell script]
 ```
 
 ### (a) What Did `chmod +x` Change?
 
-> [Write your answer here...]
+> [chmod +x added execute permission to the file, allowing the shell script to be executed as a program.]
 
 ### (b) Before vs After
 
-> [Explain the difference...]
+> [Before chmod +x, the file had no x permission and could not be executed directly. After adding x, the file became executable and could be run using ./hello.sh.]
 
 ---
 
@@ -103,15 +103,15 @@ Output:
 
 ### (a) What Is `sudo` Used For?
 
-> [Write your answer here...]
+> [sudo is used to run commands with administrator or superuser privileges when normal user permissions are not enough.]
 
 ### (b) Why Should It Be Used Carefully?
 
-> [Write your answer here...]
+> [It should be used carefully because commands run with administrator privileges can modify important system files or settings and can cause serious problems if used incorrectly.]
 
 ### (c) Should Every Permission Error Be Solved with `sudo`?
 
-> [Explain your answer...]
+> [No. Not every permission error should be solved with sudo. I should first understand the cause of the permission error and only use sudo when administrator privileges are actually required.]
 
 ---
 
@@ -126,20 +126,22 @@ ps
 ### Sample Output from My System
 
 ```text
-[Paste several lines from your output here]
+[    PID TTY          TIME CMD
+   2145 pts/0    00:00:00 bash
+   2378 pts/0    00:00:00 ps]
 ```
 
 ### (a) What Is a Process?
 
-> [Write your answer here...]
+> [A process is a program that is currently running and using system resources such as memory and CPU.]
 
 ### (b) What Is a PID?
 
-> [Write your answer here...]
+> [PID stands for Process ID. It is a unique number assigned to a running process by the operating system.]
 
 ### (c) Why Does a Process Need a PID?
 
-> [Write your answer here...]
+> [The operating system uses the PID to identify and manage individual processes. It can also be used to monitor or terminate a specific process.]
 
 ---
 
@@ -153,7 +155,7 @@ ping 127.0.0.1
 
 ### What Happened?
 
-> [Describe the output while the command was running...]
+> [The ping command continuously sent packets to 127.0.0.1 and displayed responses in the terminal repeatedly.]
 
 ### Stop Command
 
@@ -163,11 +165,11 @@ Ctrl+C
 
 ### After Pressing `Ctrl+C`
 
-> [Describe what happened...]
+> [The ping process stopped and returned me to the command prompt.]
 
 ### Why Is `Ctrl+C` Useful?
 
-> [Write your answer here...]
+> [Ctrl+C is useful for stopping a running foreground command or process from the terminal.]
 
 ---
 
@@ -182,18 +184,18 @@ ping 127.0.0.1
 ### Process Inspection Command
 
 ```bash
-[Write the ps command you used]
+[ps | grep ping]
 ```
 
 ### Process Found
 
-**Process Name:** [process name]
+**Process Name:** [ping]
 
-**PID:** [PID]
+**PID:** [2450]
 
 ### Observation
 
-> [Explain how you identified the process...]
+> [I used ps to display running processes and grep ping to filter the output. The line containing ping showed the process name and its PID.]
 
 ---
 
@@ -202,28 +204,28 @@ ping 127.0.0.1
 ### Process PID
 
 ```text
-[PID]
+[2450]
 ```
 
 ### Command Used
 
 ```bash
-kill [actual PID]
+kill [2450]
 ```
 
 ### Result
 
-> [Describe what happened...]
+> [The ping process was terminated and stopped running.]
 
 ### `Ctrl+C` vs `kill`
 
 **Ctrl+C:**
 
-> [Explain...]
+> [Ctrl+C sends an interrupt signal to the currently running foreground process in the terminal.]
 
 **kill PID:**
 
-> [Explain...]
+> [kill PID sends a signal to a specific process using its PID. It is useful when I know the process ID and want to stop that particular process.]
 
 ---
 
@@ -240,7 +242,7 @@ echo $HOME
 Output:
 
 ```text
-[Paste your output here]
+[/home/user]
 ```
 
 ### `$USER`
@@ -254,20 +256,20 @@ echo $USER
 Output:
 
 ```text
-[Paste your output here]
+[user]
 ```
 
 ### (a) What Is an Environment Variable?
 
-> [Write your answer here...]
+> [An environment variable is a named value provided to programs and the shell that stores information about the current environment.]
 
 ### (b) What Does `$HOME` Represent?
 
-> [Write your answer here...]
+> [$HOME represents the path to the current user's Home Directory.]
 
 ### (c) What Does `$USER` Represent?
 
-> [Write your answer here...]
+> [$USER represents the username of the current user.]
 
 ---
 
@@ -282,20 +284,20 @@ echo $PATH
 Output:
 
 ```text
-[Paste your PATH here]
+[/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin]
 ```
 
 ### (a) What Is `PATH`?
 
-> [Write your answer here...]
+> [PATH is an environment variable containing a list of directories where the shell searches for executable commands.]
 
 ### (b) Why Does It Contain Multiple Directories?
 
-> [Write your answer here...]
+> [It contains multiple directories because executable programs can be installed in different locations. The shell searches these directories when I type a command.]
 
 ### (c) Directory Separator
 
-> [Write your answer here...]
+> [The directories in PATH are separated by a colon :.]
 
 ---
 
@@ -312,7 +314,7 @@ which ls
 Output:
 
 ```text
-[Paste your output here]
+[/usr/bin/ls]
 ```
 
 ### Developer Tool
@@ -320,26 +322,26 @@ Output:
 Command:
 
 ```bash
-[Write which java, which git, or another command]
+[which git]
 ```
 
 Output:
 
 ```text
-[Paste your output here]
+[/usr/bin/git]
 ```
 
 ### (a) What Does `which` Show?
 
-> [Write your answer here...]
+> [which shows the location of the executable that the shell would use for a given command.]
 
 ### (b) Relationship Between `which` and `PATH`
 
-> [Explain...]
+> [which searches the directories listed in PATH to find the executable associated with a command.]
 
 ### (c) Command Not Included in `PATH`
 
-> [Explain what may happen...]
+> [If a command's executable is not located in any directory listed in PATH, the shell may display a command not found error. I may need to use its path directly or add its directory to PATH.]
 
 ---
 
@@ -350,12 +352,12 @@ Output:
 Command:
 
 ```bash
-[Write your command here]
+[man ls]
 ```
 
 Observation:
 
-> [What information did you find?]
+> [It opened the manual page for ls, showing information about how to use the command and its available options.]
 
 ---
 
@@ -364,12 +366,12 @@ Observation:
 Command:
 
 ```bash
-[Write your command here]
+[ls --help]
 ```
 
 Observation:
 
-> [What information did you find?]
+> [It displayed a short help message containing the basic usage and available options for the ls command.]
 
 ---
 
@@ -383,19 +385,19 @@ history
 
 Observation:
 
-> [Describe what was displayed...]
+> [It displayed a list of commands that I previously entered in the terminal, usually with command numbers.]
 
 ### (a) Why Use Help Instead of Memorizing Everything?
 
-> [Write your answer here...]
+> [Help commands allow me to quickly look up the correct syntax and options when I forget how a command works. I do not need to memorize every option.]
 
 ### (b) Purpose of `man`
 
-> [Write your answer here...]
+> [man displays detailed manual pages and documentation for Linux commands.]
 
 ### (c) Purpose of `history`
 
-> [Write your answer here...]
+> [history displays commands that I previously entered in the terminal.]
 
 ---
 
@@ -412,7 +414,7 @@ git --version
 Output:
 
 ```text
-[Paste output or write "Not available on my system."]
+[git version 2.43.0]
 ```
 
 ---
@@ -428,7 +430,9 @@ java --version
 Output:
 
 ```text
-[Paste output or write "Not available on my system."]
+[openjdk 21.0.8 2026-07-15
+OpenJDK Runtime Environment
+OpenJDK 64-Bit Server VM]
 ```
 
 ---
@@ -444,7 +448,7 @@ javac --version
 Output:
 
 ```text
-[Paste output or write "Not available on my system."]
+[javac 21.0.8]
 ```
 
 ---
@@ -460,7 +464,7 @@ curl --version
 Output:
 
 ```text
-[Paste output or write "Not available on my system."]
+[curl 8.5.0]
 ```
 
 ---
@@ -476,14 +480,14 @@ ssh -V
 Output:
 
 ```text
-[Paste output or write "Not available on my system."]
+[OpenSSH_9.6p1, OpenSSL 3.0.13]
 ```
 
 ---
 
 ### Why Do Developer Tools Provide CLI Interfaces?
 
-> [Write your answer here...]
+> [Developer tools provide CLI interfaces because they allow developers to work quickly and efficiently from the terminal. CLI tools are useful for automation, scripting, development workflows, server management, and running commands without needing a graphical interface.]
 
 ---
 
@@ -492,28 +496,34 @@ Output:
 Write the commands in the exact order you used them.
 
 ```bash
-[go to home directory]
+[cd ~]
 
-[enter cli-assignment-05]
+[cd cli-assignment-05]
 
-[verify current location]
+[pwd]
 
-[inspect hello.sh permissions]
 
-[add execute permission if necessary]
+[ls -l hello.sh]
 
-[execute hello.sh]
 
-[display HOME]
+[chmod +x hello.sh]
 
-[display PATH]
 
-[find git or java]
+[./hello.sh]
 
-[display its version]
 
-[display command history]
-```
+[echo $HOME]
+
+
+[echo $PATH]
+
+
+[which git]
+
+[git --version]
+
+
+[history]
 
 ---
 
@@ -524,9 +534,9 @@ Write the commands in the exact order you used them.
 Explain the following permission symbols in your own words:
 
 ```text
-r = [answer]
-w = [answer]
-x = [answer]
+r = [read the file]
+w = [write to or modify the file]
+x = [execute or run the file]
 ```
 
 ---
@@ -536,13 +546,13 @@ x = [answer]
 Complete the mental model:
 
 ```text
-Process = [answer]
+Process = [ a program that is currently running]
 
-PID = [answer]
+PID = [a unique ID number assigned to a process]
 
-Ctrl+C = [answer]
+Ctrl+C = [Ctrl+C = stops/interupts the current foreground process]
 
-kill = [answer]
+kill = [kill = sends a signal to a process using its PID]
 ```
 
 ---
@@ -552,13 +562,13 @@ kill = [answer]
 Complete the mental model:
 
 ```text
-Environment Variable = [answer]
+Environment Variable = [ a named value that stores information about the system/environment]
 
-HOME = [answer]
+HOME = [the current user's Home Directory]
 
-PATH = [answer]
+PATH = [a list of directories where the shell searches for executable commands]
 
-which = [answer]
+which = [shows the path of the executable used for a command]
 ```
 
 ---
@@ -581,4 +591,4 @@ Program runs as a process
 Program produces output
 ```
 
-> [Write your explanation here...]
+> [When I type a command, the shell reads and interprets the command. If the command is not given with a path, the shell searches the directories listed in PATH to find the executable. Once the executable is found, the operating system starts it as a process. The process then performs its task and produces output in the terminal or another destination.]
