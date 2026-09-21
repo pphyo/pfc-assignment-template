@@ -1,37 +1,37 @@
 # 📝 Solution: What is Computer Science?
 
-**Student Name:** [Your Name / e.g., Kyaw Kyaw]
-**Date:** [YYYY-MM-DD]
+**Student Name:**  Linn Thant Soe
+**Date:** 8/02/2026
 
 ---
 
 ### 1. Real-world Analogy
 
-> Selected Daily Activity: **[e.g., Making Coffee]**
+> Selected Daily Activity: **[Making Coffee]**
 
 * **Problem:**
-  * [Write your answer here...]
+  * To  get Super cup of coffee with coffee bean and normal water.
 * **Input:**
-  * [Write your answer here...]
+  * water, coffee beans, sugar  and click that button ....
 * **Process:**
-  * [Write your answer here...]
+  * making water  wi  th electricity  to be hot and get a slovent the coffee beans.
 * **Output:**
-  * [Write your answer here...]
+  * get a cup of coffee like expresso...
 
 ---
 
 ### 2. Digital App Analogy (Software)
 
-> Selected Application: **[e.g., Foodpanda]**
+> Selected Application: **[Foodpanda]**
 
 * **Problem:**
-  * [Write your answer here...]
+  * Collecting foods for the customers who ordered.
 * **Input:**
-  * [Write your answer here...]
+  * the ordered foods,rider(the deliver)
 * **Process:**
-  * [Write your answer here...]
+  * after the customer order food and the rider  giving the food which order by customer and give the customer to their home.
 * **Output:**
-  * [Write your answer here...]
+  * the customer get their ordered.
 
 ---
 
@@ -40,4 +40,5 @@
 Explain the statement *"Computer Science is not just about writing code"* in your own words. (*AI contents are not allowed.*)
 
 **Answer:**
-> [Write your detailed explanation here...]
+> Computer Science is not just about writing code that is also included the problem sloving  skill. Math is a subject in that subject the theory and formula are main as  to get solution as like that  in computer science coding is a tool to solve that main problem.Computer Science also included Logic and Algorithms ,Systems and Design etc. But in a smiple word that only included 3 words . Input , process and Output . Input is that actions must the user provide to the system. Process is  the system handle that input and Output is  the final result produced by the system .
+ 
