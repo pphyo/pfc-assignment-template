@@ -11,31 +11,31 @@
 
 **Answer:**
 
-> [Write your answer here...]
+> [Gui is Graphical User interface that can easily click menu and button.]
 
 ### (b) What is a CLI?
 
 **Answer:**
 
-> [Write your answer here...]
+> [CLI is command line Interface and  that can command the computer how to do.]
 
 ### (c) A Task That Can Be Done with Both
 
-**Selected Task:** [Write a task here...]
+**Selected Task:** [Let it opening VsCode]
 
 **Using GUI:**
 
-> [Explain how the task could be done using a GUI...]
+> [We click that folder what we want to open and click open with Vscode and that can easily open vscode]
 
 **Using CLI:**
 
-> [Explain how the same task could be done using a CLI...]
+> [if  we are using with cli we go that folder path in cmd or shell and type code .  after that that goes to vscode.]
 
 ### (d) Why Should Developers Learn the CLI?
 
 **Answer:**
 
-> [Write your answer here...]
+> [Developer Learn the cli because servers don't have graphical user interface and only understand the command.]
 
 ---
 
@@ -43,15 +43,15 @@
 
 ### Terminal
 
-> [Explain what a Terminal is...]
+> [Terminal ia the application where we can command and see the output]
 
 ### Shell
 
-> [Explain what a Shell is...]
+> [The Program that read commands and ask the operation system to excute them]
 
 ### Example Shell
 
-> [Write one example...]
+> [Example shell are bash and zsh.]
 
 ---
 
@@ -65,14 +65,14 @@ ls
 
 ### Correct Order
 
-1. [First step]
-2. [Second step]
-3. [Third step]
-4. [Fourth step]
+1. [ The user types a command. ]
+2. [The shell interprets the command.]
+3. [The program is executed.]
+4. [The program produces output.]
 
 ### Explanation
 
-> [Explain the flow in your own words...]
+> [We type the command  in the shell the shell interprets our command The program performs  the work and the computer returns output]
 
 ---
 
@@ -86,9 +86,9 @@ ls -la projects
 
 | Part      | Answer   | Purpose   |
 |-----------|----------|-----------|
-| Command   | [answer] | [purpose] |
-| Option(s) | [answer] | [purpose] |
-| Argument  | [answer] | [purpose] |
+| Command   | [ls] |       [to see list view ] |
+| Option(s) | [-la] | [to see all details and long format] |
+| Argument  | [answer] | [tell ls to make specific folder or file ] |
 
 ---
 
@@ -96,12 +96,12 @@ ls -la projects
 
 ### (a) Main Command-Line Style
 
-> [Write your answer here...]
+> [Linux]
 
 ### (b) Linux and macOS
 
-> [Explain why most commands in this module work on both...]
+> [macos provides the unix-style and since both share the same standard line tools and file logic system.]
 
 ### (c) Windows Environment
 
-> [Write your answer here...]
+> [ WSL also called (Windows Subsystem for Linux)]
