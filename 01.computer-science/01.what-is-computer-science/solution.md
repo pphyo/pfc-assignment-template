@@ -1,37 +1,38 @@
 # 📝 Solution: What is Computer Science?
 
-**Student Name:** [Your Name / e.g., Kyaw Kyaw]
-**Date:** [YYYY-MM-DD]
+**Student Name:** Bhone Myat Paing
+**Date:** 2026-08-03
 
 ---
 
 ### 1. Real-world Analogy
 
-> Selected Daily Activity: **[e.g., Making Coffee]**
-
+> Selected Daily Activity: **Turning On Light** Switch 
 * **Problem:**
-  * [Write your answer here...]
+  * the room is dark at night
 * **Input:**
-  * [Write your answer here...]
+  * press the switch buttom to open light
 * **Process:**
-  * [Write your answer here...]
+  * -when the user press the switch buttom 
+   -electricity flows through the wire to the light bulb 
 * **Output:**
-  * [Write your answer here...]
+  * the light bulb starting light and the room become light
 
 ---
 
 ### 2. Digital App Analogy (Software)
 
-> Selected Application: **[e.g., Foodpanda]**
+> Selected Application: **Camera**
 
 * **Problem:**
-  * [Write your answer here...]
+  * the user want to make memories with his family as a photo
 * **Input:**
-  * [Write your answer here...]
+  * open camera software and touch the shot
 * **Process:**
-  * [Write your answer here...]
+  *when the user shot,software and hardware of the phone are work to take a photo together.
+  And after work,show result as a photo at photo gallery
 * **Output:**
-  * [Write your answer here...]
+  * the user get the photo at photo gallery and can save memories with his family
 
 ---
 
@@ -40,4 +41,4 @@
 Explain the statement *"Computer Science is not just about writing code"* in your own words. (*AI contents are not allowed.*)
 
 **Answer:**
-> [Write your detailed explanation here...]
+> It's not about writing code.It's about probleming solving ,thinking at real world also. 
