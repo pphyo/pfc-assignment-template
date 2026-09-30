@@ -1,7 +1,7 @@
 # 📝 Solution: How Programmers Plan Before They Code
 
-**Student Name:** [Your Name / e.g., Kyaw Kyaw]
-**Date:** [YYYY-MM-DD]
+**Student Name:** Bhone Myat Paing
+**Date:** 2026-8-9
 
 ---
 
@@ -9,27 +9,53 @@
 
 #### (a) Definition & Purpose of Pseudocode
 * **Answer:**
-  > [Explain what Pseudocode is and why it acts as a blueprint/bridge before writing code...]
+  > pseudocode is code with simple command.it easy and simiple to write the program step
 
 #### (b) Keyword Matching
-* **INPUT:** [ Function # ... ]
-* **OUTPUT:** [ Function # ... ]
-* **SET:** [ Function # ... ]
-* **IF / ELSE:** [ Function # ... ]
-* **REPEAT / UNTIL:** [ Function # ... ]
+* **INPUT:** Receive data or response from the user.
+* **OUTPUT:** Display a message or result to the user.
+* **SET:**Store or update a value in a variable.
+* **IF / ELSE:** Check conditions and make decisions.
+* **REPEAT / UNTIL:** Loop or repeat actions until a condition is met.
 
 ---
 
 ### Task 2: Coffee-Making Logic Analysis
 
-* **Decision Example:** `[ Write the line/block from the script... ]`
-* **Repetition Example:** `[ Write the line/block from the script... ]`
-* **Action Verb Example:** `[ Write at least 2 action verbs used... ]`
+* **Decision Example:** IF sugar add = "yes" Then
+add 'sugar'
+ELASE
+* **Repetition Example:** STIR coffee
+UNTILL coffee dissolved
+* **Action Verb Example:** `add,pure`
 
 ---
 
 ### Task 3: Pseudocode Challenge - Automatic Washing Machine
 
 ```pseudo
-[Write your pseudocode here]
+START
+SET Status = "IDLE"
+
+INPUT washCycle
+INPUT hotWaterChoice
+
+IF hotWaterChoice = "YES" 
+  OUTPUT "Heating water..."
+ELSE
+  OUTPUT "Using cold water..."
+END IF
+
+Fill water
+Add detergent
+
+REPEAT  
+  SPIN drum
+UNTIL washTimer = 0
+
+Drain water
+SET washStatus = "FINISHED"
+OUTPUT "beep"
+
+END
 ```
