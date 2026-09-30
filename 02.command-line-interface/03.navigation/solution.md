@@ -1,7 +1,7 @@
 # 📝 Solution: Filesystem Navigation
 
-**Student Name:** [Your Name]
-**Date:** [YYYY-MM-DD]
+**Student Name:** [KYAW ZAW LIN]
+**Date:** [2026/08/16]
 
 ---
 
@@ -17,33 +17,33 @@ pwd
 ### Output
 
 ```text
-[Paste your pwd output here]
+[/home/kyawg]
 ```
 
 ### What Does `~` Represent?
 
-> [Write your answer here...]
+> [user home directory]
 
 ### Why Verify with `pwd`?
 
-> [Write your answer here...]
+> [exact your current location]
 
 ---
 
 ## 2. Navigate into an Existing Directory
 
-**Selected Directory:** [directory name]
+**Selected Directory:** [Documents]
 
 **Command Used:**
 
 ```bash
-[Write your cd command here]
+[cd Documents]
 ```
 
 **Result of `pwd`:**
 
 ```text
-[Paste your output here]
+[/mnt/c/Users/kyawg/Documents]
 ```
 
 ---
@@ -58,12 +58,12 @@ cd ..
 
 ### What Does `..` Represent?
 
-> [Write your answer here...]
+> [parent directory]
 
 ### Location After Moving Back
 
 ```text
-[Paste your pwd output here]
+[/mnt/c/Users/kyawg]
 ```
 
 ---
@@ -73,7 +73,7 @@ cd ..
 ### My Home Directory
 
 ```text
-[Paste your home directory absolute path here]
+[/mnt/c/Users/kyawg]
 ```
 
 ### Absolute `cd` Command Used
@@ -84,7 +84,7 @@ cd ..
 
 ### Why Is This an Absolute Path?
 
-> [Write your explanation here...]
+> [start from /]
 
 ---
 
@@ -93,12 +93,12 @@ cd ..
 ### Relative `cd` Command Used
 
 ```bash
-[Write your command here]
+[cd Documents ]
 ```
 
 ### Why Is This a Relative Path?
 
-> [Write your explanation here...]
+> [not include /]
 
 ---
 
@@ -106,14 +106,14 @@ cd ..
 
 | Symbol | Meaning  |
 |--------|----------|
-| `/`    | [answer] |
-| `~`    | [answer] |
-| `.`    | [answer] |
-| `..`   | [answer] |
+| `/`    | [root directory] |
+| `~`    | [user's home directory] |
+| `.`    | [current directory] |
+| `..`   | [parent directory] |
 
 ### Difference Between `.` and `..`
 
-> [Write your answer here...]
+> [. is refer to current directory and .. is refer to parent directory]
 
 ---
 
@@ -122,14 +122,14 @@ cd ..
 Write the commands in the exact order you used them.
 
 ```bash
-[command 1]
-[command 2]
-[command 3]
-[command 4]
-[command 5]
-[command 6]
-[command 7]
-[command 8]
+[cd ~]
+[pwd]
+[ls]
+[cd Documents]
+[pwd]
+[cd..]
+[pwd]
+[clear]
 ```
 
 ### Final Location

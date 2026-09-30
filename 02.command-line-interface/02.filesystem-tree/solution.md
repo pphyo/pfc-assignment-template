@@ -9,19 +9,19 @@
 
 ### (a) What does `/` represent?
 
-> [Write your answer here...]
+> [root directory]
 
 ### (b) Parent Directory of `student`
 
-> [Write your answer here...]
+> [home]
 
 ### (c) Absolute Path to `projects`
 
-> [Write the path here...]
+> [~/home/student/projects]
 
 ### (d) Documents, Downloads, and projects
 
-> [Write your answer here...]
+> [directories]
 
 ---
 
@@ -36,20 +36,20 @@ pwd
 ### My Output
 
 ```text
-[Paste your pwd output here]
+[/mnt/c/Windows/system32]
 ```
 
 ### What Does `pwd` Mean?
 
-> [Write your answer here...]
+> [print working directory]
 
 ### What Does the Output Represent?
 
-> [Write your answer here...]
+> [current location]
 
 ### Path Type
 
-> [Absolute or Relative? Explain briefly.]
+> [Absolute,start root directory/]
 
 ---
 
@@ -63,9 +63,9 @@ ls
 
 ### Entries from My Directory
 
-1. [entry]
-2. [entry]
-3. [entry]
+1. [4545ffe2-0dc4-4df4-9d02-299ef204635e_hvsocket.dll]
+2. [@facial-recognition-windows-hello.gif]
+3. [AUDIOKSE.dll]
 
 ---
 
@@ -77,7 +77,7 @@ ls -l
 
 ### What Changed?
 
-> [Describe the difference...]
+> [shows much more each items]
 
 ### Additional Information I Observed
 
@@ -95,16 +95,16 @@ ls -a
 
 ### (a) Did Additional Entries Appear?
 
-> [Yes / No — explain briefly.]
+> [Yes ]
 
 ### (b) Dot-Prefixed Names
 
-> [Explain what names beginning with `.` represent...]
+> [hidden files]
 
 ### (c) Examples from My Terminal
 
-1. [example]
-2. [example]
+1. [.07409496-a423-4a3e-b620-2cfb01a9318d_HyperV-ComputeNetwork.dll]
+2. [.@VpnToastIcon.png]
 
 ---
 

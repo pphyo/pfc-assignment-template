@@ -1,7 +1,7 @@
 # 📝 Solution: Command Line Introduction
 
-**Student Name:** [Your Name]  
-**Date:** [YYYY-MM-DD]
+**Student Name:** [KYAW ZAW LIN]  
+**Date:** [2026/08/14]
 
 ---
 
@@ -11,31 +11,31 @@
 
 **Answer:**
 
-> [Write your answer here...]
+> [Graphical User Interface]
 
 ### (b) What is a CLI?
 
 **Answer:**
 
-> [Write your answer here...]
+> [Command Line Interface]
 
 ### (c) A Task That Can Be Done with Both
 
-**Selected Task:** [Write a task here...]
+**Selected Task:** [Copy folder]
 
 **Using GUI:**
 
-> [Explain how the task could be done using a GUI...]
+> [Folder >> Right Click >> Copy]
 
 **Using CLI:**
 
-> [Explain how the same task could be done using a CLI...]
+> [ cp source_file.txt destination_folder/]
 
 ### (d) Why Should Developers Learn the CLI?
 
 **Answer:**
 
-> [Write your answer here...]
+> [Developer tools are designed around command-line workflows]
 
 ---
 
@@ -43,15 +43,15 @@
 
 ### Terminal
 
-> [Explain what a Terminal is...]
+> [The application where you type commands and see their output]
 
 ### Shell
 
-> [Explain what a Shell is...]
+> [The program that reads your commands and asks the operating system to execute them]
 
 ### Example Shell
 
-> [Write one example...]
+> [bash]
 
 ---
 
@@ -65,10 +65,10 @@ ls
 
 ### Correct Order
 
-1. [First step]
-2. [Second step]
-3. [Third step]
-4. [Fourth step]
+1. [the user types a command]
+2. [The shell interprets the command.]
+3. [The program is executed.]
+4. [The program produces output.]
 
 ### Explanation
 
@@ -86,9 +86,9 @@ ls -la projects
 
 | Part      | Answer   | Purpose   |
 |-----------|----------|-----------|
-| Command   | [answer] | [purpose] |
-| Option(s) | [answer] | [purpose] |
-| Argument  | [answer] | [purpose] |
+| Command   | [ls] | [action] |
+| Option(s) | [-la] | [how] |
+| Argument  | [projects] | [what] |
 
 ---
 
@@ -96,12 +96,12 @@ ls -la projects
 
 ### (a) Main Command-Line Style
 
-> [Write your answer here...]
+> [Bash]
 
 ### (b) Linux and macOS
 
-> [Explain why most commands in this module work on both...]
+> [macOS is built on a Unix based system,just like Linux]
 
 ### (c) Windows Environment
 
-> [Write your answer here...]
+> [WSL]
