@@ -1,7 +1,7 @@
 # 📝 Solution: Command Line Introduction
 
-**Student Name:** [Your Name]  
-**Date:** [YYYY-MM-DD]
+**Student Name:** Bhone Myat Paing  
+**Date:** 2026-8-16
 
 ---
 
@@ -11,31 +11,33 @@
 
 **Answer:**
 
-> [Write your answer here...]
+> Graphic User Interface,user can use icon or buttom to do work 
 
 ### (b) What is a CLI?
 
 **Answer:**
 
-> [Write your answer here...]
+> Command Line Interface,uer use cmd to do work by typing
 
 ### (c) A Task That Can Be Done with Both
 
-**Selected Task:** [Write a task here...]
+**Selected Task:** Creating a new directory or folder
 
-**Using GUI:**
+**Using GUI:** 
 
-> [Explain how the task could be done using a GUI...]
+> right click and new folder
 
 **Using CLI:**
 
-> [Explain how the same task could be done using a CLI...]
+> mkdir folder
 
 ### (d) Why Should Developers Learn the CLI?
 
 **Answer:**
 
-> [Write your answer here...]
+> Headless Servers: Servers run without GUI; CLI is required for remote access and management.  
+ Automation: Commands can be easily chained into repeatable scripts for tasks 
+ Direct Control & Tooling: Modern developer tools (Git, build tools, containers) are designed natively for CLI and offer faster, precise OS control 
 
 ---
 
@@ -43,15 +45,15 @@
 
 ### Terminal
 
-> [Explain what a Terminal is...]
+> the gui app box show user input output
 
 ### Shell
 
-> [Explain what a Shell is...]
+> interprets
 
 ### Example Shell
 
-> [Write one example...]
+> bash
 
 ---
 
@@ -65,14 +67,14 @@ ls
 
 ### Correct Order
 
-1. [First step]
-2. [Second step]
-3. [Third step]
-4. [Fourth step]
+1. The user types a command.
+2. The shell interprets the command
+3. The program is executed.
+4. The program produces output.
 
 ### Explanation
 
-> [Explain the flow in your own words...]
+> the user type a command in terminal,shell interpret it and finds the executable program, requests the operating system to execute it, and finally displays the resulting output back to the terminal.
 
 ---
 
@@ -86,9 +88,9 @@ ls -la projects
 
 | Part      | Answer   | Purpose   |
 |-----------|----------|-----------|
-| Command   | [answer] | [purpose] |
-| Option(s) | [answer] | [purpose] |
-| Argument  | [answer] | [purpose] |
+| Command   | ls | The action or program to be executed |
+| Option(s) | -la | Modifies the default behavior of the command.   |
+| Argument  | projects | The target (e.g., file or directory) |
 
 ---
 
@@ -96,12 +98,11 @@ ls -la projects
 
 ### (a) Main Command-Line Style
 
-> [Write your answer here...]
-
+> Linux and macos (Unix Style)
 ### (b) Linux and macOS
 
-> [Explain why most commands in this module work on both...]
+> macOS is a Unix-based operating system
 
 ### (c) Windows Environment
 
-> [Write your answer here...]
+> WSL

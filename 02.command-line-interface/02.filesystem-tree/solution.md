@@ -1,7 +1,7 @@
 # 📝 Solution: Filesystem Tree and Your Current Location
 
-**Student Name:** [Your Name]  
-**Date:** [YYYY-MM-DD]
+**Student Name:** Bhone Myat Paing 
+**Date:** 2026-8-16
 
 ---
 
@@ -9,19 +9,19 @@
 
 ### (a) What does `/` represent?
 
-> [Write your answer here...]
+> root directory
 
 ### (b) Parent Directory of `student`
 
-> [Write your answer here...]
+> Home
 
 ### (c) Absolute Path to `projects`
 
-> [Write the path here...]
+> /home/student/projects
 
 ### (d) Documents, Downloads, and projects
 
-> [Write your answer here...]
+> directories
 
 ---
 
@@ -36,20 +36,20 @@ pwd
 ### My Output
 
 ```text
-[Paste your pwd output here]
+C:\Users\chatg
 ```
 
 ### What Does `pwd` Mean?
 
-> [Write your answer here...]
+> print working directory
 
 ### What Does the Output Represent?
 
-> [Write your answer here...]
+> show full path current working directory
 
 ### Path Type
 
-> [Absolute or Relative? Explain briefly.]
+> Absolute Path
 
 ---
 
@@ -63,9 +63,9 @@ ls
 
 ### Entries from My Directory
 
-1. [entry]
-2. [entry]
-3. [entry]
+1. Pictures
+2. Save Games
+3. Musics
 
 ---
 
@@ -77,11 +77,11 @@ ls -l
 
 ### What Changed?
 
-> [Describe the difference...]
+> include file permissions (⁠rwx⁠), number of links, file owner, group, file size, and the last modification date
 
 ### Additional Information I Observed
 
-> [Write your observations here...]
+> include file permissions (⁠rwx⁠), number of links, file owner, group, file size, and the last modification date
 
 ---
 
@@ -95,16 +95,16 @@ ls -a
 
 ### (a) Did Additional Entries Appear?
 
-> [Yes / No — explain briefly.]
+> Yes 
 
 ### (b) Dot-Prefixed Names
 
-> [Explain what names beginning with `.` represent...]
+> hidden filesd 
 
 ### (c) Examples from My Terminal
 
-1. [example]
-2. [example]
+1. .bin
+2. .cache
 
 ---
 
@@ -112,12 +112,12 @@ ls -a
 
 ### Filesystem
 
-> [Explain in your own words...]
+> The overall hierarchical structure and method the operating system uses to organize and store files and directories on a storage device. 
 
 ### Directory
 
-> [Explain in your own words...]
+> A container/folder used to organize and hold files and other subdirectories
 
 ### Working Directory
 
-> [Explain in your own words...]
+> The specific directory where the user or shell is currently positioned and operating within at any given moment. 

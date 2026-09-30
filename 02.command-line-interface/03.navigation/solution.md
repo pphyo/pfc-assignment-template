@@ -1,7 +1,7 @@
 # 📝 Solution: Filesystem Navigation
 
-**Student Name:** [Your Name]
-**Date:** [YYYY-MM-DD]
+**Student Name:** Bhone Myat Paing
+**Date:** 2026-8-16
 
 ---
 
@@ -17,33 +17,32 @@ pwd
 ### Output
 
 ```text
-[Paste your pwd output here]
+C:\Users\chatg
 ```
 
 ### What Does `~` Represent?
 
-> [Write your answer here...]
-
+> The current user's home directory.
 ### Why Verify with `pwd`?
 
-> [Write your answer here...]
+> To verify and confirm that you have successfully navigated to the intended directory path.
 
 ---
 
 ## 2. Navigate into an Existing Directory
 
-**Selected Directory:** [directory name]
+**Selected Directory:** recent
 
 **Command Used:**
 
 ```bash
-[Write your cd command here]
+cd recent
 ```
 
 **Result of `pwd`:**
 
 ```text
-[Paste your output here]
+/mnt/c/Users/chatg/AppData/Roaming/Microsoft/Windows/Recent
 ```
 
 ---
@@ -58,12 +57,12 @@ cd ..
 
 ### What Does `..` Represent?
 
-> [Write your answer here...]
+> parent directory
 
 ### Location After Moving Back
 
 ```text
-[Paste your pwd output here]
+back to the perevious parent
 ```
 
 ---
@@ -79,13 +78,12 @@ cd ..
 ### Absolute `cd` Command Used
 
 ```bash
-[Write the command here]
-```
+cd /Users/chatg
 
 ### Why Is This an Absolute Path?
 
-> [Write your explanation here...]
-
+> 
+start with /
 ---
 
 ## 5. Relative Path Navigation
@@ -93,27 +91,26 @@ cd ..
 ### Relative `cd` Command Used
 
 ```bash
-[Write your command here]
+cd recent
 ```
 
 ### Why Is This a Relative Path?
 
-> [Write your explanation here...]
-
+> It does not start from the root directory (⁠/⁠); instead, it resolves relative to the current working directory
 ---
 
 ## 6. Path Symbols
 
 | Symbol | Meaning  |
 |--------|----------|
-| `/`    | [answer] |
-| `~`    | [answer] |
-| `.`    | [answer] |
-| `..`   | [answer] |
+| `/`    | root directory |
+| `~`    | home directory |
+| `.`    | current directory |
+| `..`   | parent directory |
 
 ### Difference Between `.` and `..`
 
-> [Write your answer here...]
+> current parent dir and previous parent dir
 
 ---
 
@@ -122,24 +119,24 @@ cd ..
 Write the commands in the exact order you used them.
 
 ```bash
-[command 1]
-[command 2]
-[command 3]
-[command 4]
-[command 5]
-[command 6]
-[command 7]
-[command 8]
+[cd]
+[pwd]
+[ls]
+[cd recent]
+[pwd]
+[cd ..]
+[pwd]
+[clear]
 ```
 
 ### Final Location
 
 ```text
-[Paste the final pwd output here]
+/mnt/c/Users/chatg
 ```
 
 ### Short Reflection
 
 Which navigation command or path symbol was the most useful to you, and why?
 
-> [Write your answer here...]
+> The ⁠~⁠ (tilde) symbol and ⁠cd ..⁠ command are the most useful. ⁠~⁠ provides an instant shortcut to jump back to the home directory from anywhere without typing long paths, while ⁠cd ..⁠ makes moving up the folder hierarchy fast and intuitive.
