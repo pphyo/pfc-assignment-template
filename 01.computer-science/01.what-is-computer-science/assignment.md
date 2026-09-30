@@ -9,15 +9,17 @@ In the first lesson, we explored the foundational concept of computing: **Input 
 ## 🎯 Task
 
 You are required to analyze systems based on the IPO model. Your analysis must include:
+
 1. **Problem:** What is the user's pain point or goal? Why do they need this system?
 2. **Input:** What data, materials, or actions must the user provide to the system?
 3. **Process:** How does the system handle or transform those inputs? (Explain step-by-step).
 4. **Output:** What is the final result produced by the system?
 
 You will apply this to **two** different scenarios:
-*   **Task 1:** A Real-world Analogy (e.g., making coffee, washing clothes).
-*   **Task 2:** A Digital App/Software Analogy (e.g., Foodpanda, Facebook, Grab).
-*   **Task 3:** A short reflection question on the definition of Computer Science.
+
+- **Task 1:** A Real-world Analogy (e.g., making coffee, washing clothes).
+- **Task 2:** A Digital App/Software Analogy (e.g., Foodpanda, Facebook, Grab).
+- **Task 3:** A short reflection question on the definition of Computer Science.
 
 ---
 
@@ -31,10 +33,10 @@ Write your answers in the provided `solution.md` file.
 
 ## 🚀 Submission Requirements
 
-* Keep the **Problem**, **Input**, **Process**, and **Output** distinct and clear.
-* Explain the **Process** in logical steps.
-* Write in your own words. *(AI-generated content is not allowed).*
-* Replace all `[placeholder]` texts in `solution.md` with your actual answers.
+- Keep the **Problem**, **Input**, **Process**, and **Output** distinct and clear.
+- Explain the **Process** in logical steps.
+- Write in your own words. _(AI-generated content is not allowed)._
+- Replace all `[placeholder]` texts in `solution.md` with your actual answers.
 
 ---
 
