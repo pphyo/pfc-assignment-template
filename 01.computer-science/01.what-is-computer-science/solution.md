@@ -1,7 +1,7 @@
 # 📝 Solution: What is Computer Science?
 
-**Student Name:** [Your Name / e.g., Kyaw Kyaw]
-**Date:** [YYYY-MM-DD]
+**Student Name:** Hein Khant Lin
+**Date:** [6.08.2026]
 
 ---
 
@@ -10,13 +10,13 @@
 > Selected Daily Activity: **[e.g., Making Coffee]**
 
 * **Problem:**
-  * [Write your answer here...]
+  * Example 1 Problem
 * **Input:**
-  * [Write your answer here...]
+  * Example 1 Input
 * **Process:**
-  * [Write your answer here...]
+  * Example 1 Process
 * **Output:**
-  * [Write your answer here...]
+  * Example 1 Output
 
 ---
 
@@ -25,13 +25,13 @@
 > Selected Application: **[e.g., Foodpanda]**
 
 * **Problem:**
-  * [Write your answer here...]
+  * Example 2 Problem
 * **Input:**
-  * [Write your answer here...]
+  * Example 2 Input
 * **Process:**
-  * [Write your answer here...]
+  * Example 2 Process
 * **Output:**
-  * [Write your answer here...]
+  * Example 2 Output
 
 ---
 
@@ -40,4 +40,4 @@
 Explain the statement *"Computer Science is not just about writing code"* in your own words. (*AI contents are not allowed.*)
 
 **Answer:**
-> [Write your detailed explanation here...]
+> This is the short answer.
