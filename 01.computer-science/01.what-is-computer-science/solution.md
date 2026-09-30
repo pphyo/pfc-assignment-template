@@ -1,7 +1,7 @@
 # 📝 Solution: What is Computer Science?
 
-**Student Name:** [Your Name / e.g., Kyaw Kyaw]
-**Date:** [YYYY-MM-DD]
+**Student Name:** Nyein Nyein San
+**Date:** 2.8.2026
 
 ---
 
@@ -10,13 +10,13 @@
 > Selected Daily Activity: **[e.g., Making Coffee]**
 
 * **Problem:**
-  * [Write your answer here...]
+  * wash machine
 * **Input:**
-  * [Write your answer here...]
+  * clip the  button and  put the soap
 * **Process:**
-  * [Write your answer here...]
+  * washing the clothes
 * **Output:**
-  * [Write your answer here...]
+  * get the clear clothes
 
 ---
 
@@ -25,13 +25,13 @@
 > Selected Application: **[e.g., Foodpanda]**
 
 * **Problem:**
-  * [Write your answer here...]
+  * KFC POS' System
 * **Input:**
-  * [Write your answer here...]
+  * clip the test screen button
 * **Process:**
-  * [Write your answer here...]
+  * making the choose the products
 * **Output:**
-  * [Write your answer here...]
+  * get the products you cliped
 
 ---
 
@@ -39,5 +39,5 @@
 
 Explain the statement *"Computer Science is not just about writing code"* in your own words. (*AI contents are not allowed.*)
 
-**Answer:**
-> [Write your detailed explanation here...]
+ computer science is important in real life and they give the easy way about the problem in our dily life.
+> They are the solution in difficult time in our daily life.eg .I live in Yangon ,the people who live in Yangon daily use the bus .sometime they don't have any small change so making the card that it to make the easy way .
