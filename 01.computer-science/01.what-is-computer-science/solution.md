@@ -1,7 +1,7 @@
 # 📝 Solution: What is Computer Science?
 
-**Student Name:** [Your Name / e.g., Kyaw Kyaw]
-**Date:** [YYYY-MM-DD]
+**Student Name:** Kyaw Zaw Lin
+**Date:** 2026/08/02
 
 ---
 
@@ -10,13 +10,14 @@
 > Selected Daily Activity: **[e.g., Making Coffee]**
 
 * **Problem:**
-  * [Write your answer here...]
+  * Microwave
 * **Input:**
-  * [Write your answer here...]
+  * cold food
+    set time and power level
 * **Process:**
-  * [Write your answer here...]
+  * warming it
 * **Output:**
-  * [Write your answer here...]
+  * ready to eat
 
 ---
 
@@ -25,13 +26,13 @@
 > Selected Application: **[e.g., Foodpanda]**
 
 * **Problem:**
-  * [Write your answer here...]
+  * convert yen to dollar
 * **Input:**
-  * [Write your answer here...]
+  * amount in yen
 * **Process:**
-  * [Write your answer here...]
+  * divide the yen amount by the exchange rate
 * **Output:**
-  * [Write your answer here...]
+  * amount in dollar
 
 ---
 
@@ -40,4 +41,4 @@
 Explain the statement *"Computer Science is not just about writing code"* in your own words. (*AI contents are not allowed.*)
 
 **Answer:**
-> [Write your detailed explanation here...]
+> Writing code is a tool, probleming solving is a real skill.
