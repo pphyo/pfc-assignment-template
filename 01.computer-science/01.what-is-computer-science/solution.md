@@ -1,7 +1,7 @@
 # 📝 Solution: What is Computer Science?
 
-**Student Name:** [Your Name / e.g., Kyaw Kyaw]
-**Date:** [YYYY-MM-DD]
+**Student Name:** Zaw Htwe Oo
+**Date:** 2026-07-03 
 
 ---
 
@@ -10,13 +10,13 @@
 > Selected Daily Activity: **[e.g., Making Coffee]**
 
 * **Problem:**
-  * [Write your answer here...]
+  * I want to make a cup of cofee
 * **Input:**
-  * [Write your answer here...]
+  * Coffee, water,suger and a cup.
 * **Process:**
-  * [Write your answer here...]
+  * boil water,add coffee, mix with sugar.
 * **Output:**
-  * [Write your answer here...]
+  * A hot cup of cofee.
 
 ---
 
@@ -25,13 +25,13 @@
 > Selected Application: **[e.g., Foodpanda]**
 
 * **Problem:**
-  * [Write your answer here...]
+  * I want to order food online.
 * **Input:**
-  * [Write your answer here...]
+  * location, choose restaurant, select food and payment.
 * **Process:**
-  * [Write your answer here...]
+  * App sends order to restaurant,payment accept,delivery food.
 * **Output:**
-  * [Write your answer here...]
+  * Food delivered.
 
 ---
 
@@ -40,4 +40,4 @@
 Explain the statement *"Computer Science is not just about writing code"* in your own words. (*AI contents are not allowed.*)
 
 **Answer:**
-> [Write your detailed explanation here...]
+> Computer Science is about solving day-to-day problems and automating repetitive tasks using computers and technology.
